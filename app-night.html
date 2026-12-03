@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Night — Get Your App Judged by Real Experts | Presented by GetQuickHaul</title>
+<meta name="description" content="App Night is a virtual showcase where founders enter their app by category, get a real scored feedback report from named judges, and finalists demo live. Every entrant gets the report — win or lose.">
+<style>
+  :root{ --navy:#0b2a4a; --navy2:#123a63; --red:#c8102e; --gold:#f2b705; --ink:#1c2733; --mut:#5a6a7a; --bg:#f6f8fa; --card:#ffffff; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 18px;}
+  header.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%); color:#fff; padding:52px 0 44px; text-align:center;}
+  header.hero .kicker{color:var(--gold); font-weight:700; letter-spacing:2.5px; font-size:13px; text-transform:uppercase;}
+  header.hero h1{font-size:46px; line-height:1.1; margin:12px 0 6px;}
+  header.hero h1 .gold{color:var(--gold);}
+  header.hero .sub{font-size:19px; color:#dbe6f2; max-width:640px; margin:10px auto 0;}
+  header.hero .meta{margin-top:18px; font-size:15px; color:#fff;}
+  header.hero .meta span{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); padding:5px 12px; border-radius:20px; margin:0 4px; display:inline-block;}
+  .cta{display:inline-block; background:var(--red); color:#fff; font-weight:700; font-size:17px; padding:13px 30px; border-radius:8px; text-decoration:none; margin-top:24px;}
+  section{padding:38px 0 6px;}
+  h2{font-size:26px; color:var(--navy); margin-bottom:8px;}
+  h2 .bar{color:var(--red);}
+  p.lead{color:var(--mut); font-size:16.5px; margin-bottom:14px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:14px 0 8px;}
+  .card{background:var(--card); border:1px solid #e2e9f0; border-top:4px solid var(--gold); border-radius:10px; padding:18px;}
+  .card h3{font-size:17px; color:var(--navy); margin-bottom:5px;}
+  .card p{font-size:14.5px; color:var(--mut);}
+  .steps{counter-reset:step; margin:10px 0;}
+  .steps li{list-style:none; background:var(--card); border:1px solid #e2e9f0; border-radius:10px; padding:14px 16px 14px 58px; position:relative; margin-bottom:10px; font-size:15.5px;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:14px; top:12px; width:30px; height:30px; background:var(--navy); color:#fff; border-radius:50%; text-align:center; line-height:30px; font-weight:700;}
+  .cats{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:12px 0;}
+  .cat{background:var(--navy); color:#fff; border-radius:10px; padding:14px 16px; font-weight:600; font-size:15.5px;}
+  .cat small{display:block; font-weight:400; color:#bcd0e6; font-size:13px; margin-top:2px;}
+  .cat.grand{background:var(--gold); color:var(--navy);}
+  .cat.grand small{color:#5c4a00;}
+  ul.check{margin:8px 0 8px 4px;}
+  ul.check li{list-style:none; padding:5px 0 5px 28px; position:relative; font-size:15.5px;}
+  ul.check li::before{content:"✓"; position:absolute; left:2px; color:var(--red); font-weight:800;}
+  .price{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:14px 0;}
+  .pbox{background:var(--card); border:2px solid var(--navy); border-radius:10px; padding:20px; text-align:center;}
+  .pbox.hot{border-color:var(--red);}
+  .pbox .amt{font-size:38px; font-weight:800; color:var(--navy);}
+  .pbox .lbl{font-weight:700; color:var(--red); text-transform:uppercase; font-size:13px; letter-spacing:1px;}
+  .pbox p{color:var(--mut); font-size:14px; margin-top:6px;}
+  form{background:var(--card); border:1px solid #e2e9f0; border-radius:12px; padding:24px; margin:16px 0 30px;}
+  form label{display:block; font-weight:600; font-size:14.5px; margin:14px 0 5px; color:var(--navy);}
+  form input, form select, form textarea{width:100%; padding:11px 12px; border:1px solid #c4d0dc; border-radius:8px; font-size:15.5px; font-family:inherit;}
+  form .row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media(max-width:560px){ form .row{grid-template-columns:1fr;} header.hero h1{font-size:36px;} }
+  .chk{display:flex; gap:9px; align-items:flex-start; margin-top:14px; font-size:14.5px;}
+  .chk input{width:auto; margin-top:3px;}
+  button.submit{background:var(--red); color:#fff; border:none; font-size:17px; font-weight:700; padding:14px 26px; border-radius:8px; width:100%; margin-top:20px; cursor:pointer;}
+  .fineprint{font-size:13px; color:var(--mut); margin-top:12px;}
+  #ok{display:none; background:#e9f7ee; border:1px solid #9fd3ae; color:#14532d; border-radius:10px; padding:18px; margin:16px 0 30px; font-size:15.5px;}
+  #err{display:none; background:#fdecec; border:1px solid #f0b4b4; color:#7f1d1d; border-radius:10px; padding:14px; margin-top:14px; font-size:14.5px;}
+  .fair{background:#fff8e1; border:1px solid var(--gold); border-radius:10px; padding:18px; margin:14px 0;}
+  .fair h3{color:var(--navy); margin-bottom:6px;}
+  .fair p{font-size:15px; color:var(--ink);}
+  footer{background:var(--navy); color:#cfe0f0; padding:30px 0 36px; margin-top:40px; text-align:center; font-size:14px;}
+  footer img{width:150px; background:#fff; border-radius:10px; padding:6px;}
+  footer a{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Presented by GetQuickHaul</div>
+    <h1>APP <span class="gold">NIGHT</span></h1>
+    <p class="sub">You built an app. Now find out if it's good — from real experts, in writing.</p>
+    <div class="meta"><span>🌐 Virtual — join from anywhere</span><span>📅 First edition: January 2027</span><span>🏆 8 categories + App of the Night</span></div>
+    <br><a class="cta" href="#enter">Enter Your App</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2><span class="bar">|</span> What you get</h2>
+    <p class="lead">About 300,000 new apps launch every month — and most never hear a single honest word about them. App Night fixes that. Enter your app in your category and you receive a <strong>scored feedback report from named judges</strong> on a published rubric. Win or lose, the report is yours.</p>
+    <div class="grid">
+      <div class="card"><h3>📋 The Report</h3><p>Scores on 6 dimensions, what's working, your top 3 fixes in priority order — delivered within 7 days of the event.</p></div>
+      <div class="card"><h3>🎤 The Stage</h3><p>Finalists demo live on App Night, 5 minutes in front of judges and a founder audience.</p></div>
+      <div class="card"><h3>🏆 The Win</h3><p>One winner per category, plus one App of the Night. Winners get the badge, the press, and the bragging rights.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> How it works</h2>
+    <ol class="steps">
+      <li><strong>Enter below</strong> — fill the form and we'll email your secure payment link.</li>
+      <li><strong>Pre-qualification</strong> — we check your app against the entry rules within 5 days. If it doesn't qualify, you get the reason and a <strong>full refund</strong>.</li>
+      <li><strong>Judging</strong> — every qualified app is scored on the published rubric: AI first pass for consistency, human judges decide and sign.</li>
+      <li><strong>App Night</strong> — finalists demo live; category winners and the App of the Night are announced on the show.</li>
+      <li><strong>Your report lands</strong> — within 7 days, in your inbox, whatever the result.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> Categories</h2>
+    <div class="cats">
+      <div class="cat">🤖 AI &amp; Productivity</div>
+      <div class="cat">💪 Health &amp; Wellness</div>
+      <div class="cat">💼 Finance &amp; Business Tools</div>
+      <div class="cat">🚚 Local Services / Food / Travel</div>
+      <div class="cat">📚 Education &amp; Family</div>
+      <div class="cat">🎉 Lifestyle / Social / Entertainment</div>
+      <div class="cat">🌱 First-Time Founder<small>Your first app, judged against your peers</small></div>
+      <div class="cat">❤️ Community &amp; Social Impact<small>Apps that exist to help</small></div>
+      <div class="cat grand">👑 App of the Night<small>Chosen from the category winners</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> What the judges look for</h2>
+    <p class="lead">Six dimensions, 10 points each — published here, before you pay a dime:</p>
+    <ul class="check">
+      <li><strong>First impression &amp; clarity</strong> — can a stranger say what your app does in 10 seconds?</li>
+      <li><strong>Onboarding</strong> — how fast a new user reaches the first "it works" moment.</li>
+      <li><strong>The core job</strong> — the one thing your app exists to do, done well, end to end.</li>
+      <li><strong>Design &amp; polish</strong> — the details that make it feel finished.</li>
+      <li><strong>Store listing</strong> — icon, screenshots, description: would the page convert?</li>
+      <li><strong>Business sense</strong> — a visible path to users and money.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> Entry rules — pre-qualification</h2>
+    <ul class="check">
+      <li>Your app is <strong>live</strong> on the App Store or Google Play — or has a working public beta link that installs on a normal phone.</li>
+      <li>It <strong>works</strong>: opens without crashing, core function works end to end.</li>
+      <li>It's <strong>yours</strong> — you're the owner/creator, or you have the owner's written OK.</li>
+      <li>Your store listing is <strong>complete</strong>: icon, real description, at least 3 screenshots.</li>
+      <li>The app follows its store's policies and the law.</li>
+      <li>One app may enter at most <strong>2 categories</strong>.</li>
+    </ul>
+    <div class="fair">
+      <h3>🤝 The fairness promise</h3>
+      <p>Paying never guarantees a spot — and never buys a result. If your app doesn't pass pre-qualification, your fee comes back in full, with the reason and a standing invitation to fix it and enter the next round. Judges never score an app they have any tie to. The host's own app is never a contestant. The fee buys the review and the report — nothing else.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> Pricing</h2>
+    <div class="price">
+      <div class="pbox hot"><div class="lbl">Early-bird</div><div class="amt">$79</div><p>First category, while early-bird lasts. Full judging + report included.</p></div>
+      <div class="pbox"><div class="lbl">Standard</div><div class="amt">$99</div><p>First category at the regular rate.</p></div>
+      <div class="pbox"><div class="lbl">Second category</div><div class="amt">+$39</div><p>Enter the same app in a second category (max 2).</p></div>
+    </div>
+    <p class="fineprint">Audience attendance is free. Refunds: full refund if your app fails pre-qualification or the event is cancelled; no refund once a qualified app has gone to judging (the review work is the product).</p>
+  </section>
+
+  <section id="enter">
+    <h2><span class="bar">|</span> Enter your app</h2>
+    <p class="lead">Fill this in and we'll email your secure payment link to complete the entry. Submitting the form costs nothing.</p>
+    <form id="entryForm">
+      <div class="row">
+        <div><label for="f_name">Your name *</label><input id="f_name" required autocomplete="name"></div>
+        <div><label for="f_email">Email *</label><input id="f_email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="row">
+        <div><label for="f_app">App name *</label><input id="f_app" required></div>
+        <div><label for="f_store">App Store / Google Play link *</label><input id="f_store" type="url" placeholder="https://…" required></div>
+      </div>
+      <label for="f_oneline">What does your app do — in one sentence? *</label>
+      <input id="f_oneline" required maxlength="200">
+      <div class="row">
+        <div><label for="f_cat">Category *</label>
+          <select id="f_cat" required>
+            <option value="">Choose…</option>
+            <option>AI &amp; Productivity</option>
+            <option>Health &amp; Wellness</option>
+            <option>Finance &amp; Business Tools</option>
+            <option>Local Services / Food / Travel</option>
+            <option>Education &amp; Family</option>
+            <option>Lifestyle / Social / Entertainment</option>
+            <option>First-Time Founder</option>
+            <option>Community &amp; Social Impact</option>
+          </select></div>
+        <div><label for="f_stage">Stage *</label>
+          <select id="f_stage" required>
+            <option value="">Choose…</option>
+            <option>Just launched (under 3 months)</option>
+            <option>Launched — finding first users</option>
+            <option>Growing — steady users/revenue</option>
+          </select></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="f_cat2"> <span>Add a <strong>second category (+$39)</strong> — we'll confirm which one by email.</span></label>
+      <label for="f_notes">Anything we should know? (optional)</label>
+      <textarea id="f_notes" rows="3"></textarea>
+      <label class="chk"><input type="checkbox" id="f_rules" required> <span>I confirm the app is mine (or I have the owner's OK), it is live/installable, and I have read the entry rules and refund policy above. *</span></label>
+      <button class="submit" type="submit">Submit Entry</button>
+      <div id="err"></div>
+      <p class="fineprint">Presented by GetQuickHaul LLC. Your details go only to running this event — never sold, never shared.</p>
+    </form>
+    <div id="ok">✅ <strong>Entry received!</strong> Check your email — we'll send your secure payment link and next steps within one business day. If your app passes pre-qualification, you're in. If not, full refund and the exact reason why. Welcome to App Night.</div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <img src="logo-van-net-1024.png" alt="GetQuickHaul"><br><br>
+    App Night is presented by <strong>GetQuickHaul LLC</strong> — the community cargo platform.<br>
+    Book a pickup at <a href="https://getquickhaulnj.com">GetQuickHaulNJ.com</a> · Download the app: <a href="https://apps.apple.com/us/app/id6823931211">App Store</a><br>
+    👉 Follow @getquickhaulnj
+  </div>
+</footer>
+
+<script>
+document.getElementById('entryForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var btn = e.target.querySelector('button.submit');
+  btn.disabled = true; btn.textContent = 'Sending…';
+  var data = {
+    _subject: 'APP NIGHT ENTRY — ' + document.getElementById('f_app').value,
+    founder_name: document.getElementById('f_name').value,
+    email: document.getElementById('f_email').value,
+    app_name: document.getElementById('f_app').value,
+    store_link: document.getElementById('f_store').value,
+    one_sentence: document.getElementById('f_oneline').value,
+    category: document.getElementById('f_cat').value,
+    stage: document.getElementById('f_stage').value,
+    second_category: document.getElementById('f_cat2').checked ? 'YES (+$39)' : 'No',
+    notes: document.getElementById('f_notes').value,
+    rules_confirmed: document.getElementById('f_rules').checked ? 'YES' : 'NO'
+  };
+  fetch('https://formsubmit.co/ajax/getquickhaul@gmail.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(data)
+  }).then(function(r){
+    if(!r.ok) throw new Error('send failed');
+    document.getElementById('entryForm').style.display = 'none';
+    document.getElementById('ok').style.display = 'block';
+    window.scrollTo({top: document.getElementById('ok').offsetTop - 80, behavior: 'smooth'});
+  }).catch(function(){
+    btn.disabled = false; btn.textContent = 'Submit Entry';
+    var er = document.getElementById('err');
+    er.style.display = 'block';
+    er.textContent = 'Something went wrong sending your entry. Please try again, or email us at getquickhaul@gmail.com.';
+  });
+});
+</script>
+</body>
+</html>
