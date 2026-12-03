@@ -18,6 +18,7 @@
   header.hero .meta{margin-top:18px; font-size:15px; color:#fff;}
   header.hero .meta span{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); padding:5px 12px; border-radius:20px; margin:0 4px; display:inline-block;}
   .cta{display:inline-block; background:var(--red); color:#fff; font-weight:700; font-size:17px; padding:13px 30px; border-radius:8px; text-decoration:none; margin-top:24px;}
+  .pbox .pbtn{display:inline-block; margin-top:12px; background:var(--red); color:#fff; font-weight:700; font-size:15px; padding:9px 18px; border-radius:8px; text-decoration:none;}
   section{padding:38px 0 6px;}
   h2{font-size:26px; color:var(--navy); margin-bottom:8px;}
   h2 .bar{color:var(--red);}
@@ -67,7 +68,8 @@
 <header class="hero">
   <div class="wrap">
     <div class="kicker">Presented by GetQuickHaul</div>
-    <h1>APP <span class="gold">NIGHT</span></h1>
+    <img src="app-night-live-logo-hero.png" alt="App Night Live" style="max-width:540px;width:92%;height:auto;margin:10px auto 2px;display:block;">
+    <h1 style="position:absolute;left:-9999px;">App Night Live</h1>
     <p class="sub">You built an app. Now find out if it's good — from real experts, in writing.</p>
     <div class="meta"><span>🌐 Virtual — join from anywhere</span><span>📅 First edition: January 2027</span><span>🏆 8 categories + App of the Night</span></div>
     <br><a class="cta" href="#enter">Enter Your App</a>
@@ -145,9 +147,9 @@
     <h2><span class="bar">|</span> Entry packages</h2>
     <p style="margin-bottom:12px;">Every package is judged in the same pool, on the same rubric, by the same judges. A bigger package buys you more feedback — <strong>never a better chance to win.</strong></p>
     <div class="price">
-      <div class="pbox hot"><div class="lbl">The Review</div><div class="amt">$99</div><p>Early bird $79. One category · the full scored report, signed by the judges · top 3 fixes · private category standing · winner eligibility · report within 7 days.</p></div>
-      <div class="pbox"><div class="lbl">The Deep Dive</div><div class="amt">$199</div><p>Early bird $169. Everything in The Review, plus screen-by-screen notes, a store-listing teardown, a 20-minute call with a judge, and your report in 48 hours.</p></div>
-      <div class="pbox"><div class="lbl">The Studio</div><div class="amt">$349</div><p>Early bird $299. Two apps, each with the full Deep Dive, plus one combined 30-minute strategy call.</p></div>
+      <div class="pbox hot"><div class="lbl">The Review</div><div class="amt">$99</div><p>Early bird $79. One category · the full scored report, signed by the judges · top 3 fixes · private category standing · winner eligibility · report within 7 days.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Review')">Enter with The Review</a></div>
+      <div class="pbox"><div class="lbl">The Deep Dive</div><div class="amt">$199</div><p>Early bird $169. Everything in The Review, plus screen-by-screen notes, a store-listing teardown, a 20-minute call with a judge, and your report in 48 hours.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Deep Dive')">Enter with The Deep Dive</a></div>
+      <div class="pbox"><div class="lbl">The Studio</div><div class="amt">$349</div><p>Early bird $299. Two apps, each with the full Deep Dive, plus one combined 30-minute strategy call.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Studio')">Enter with The Studio</a></div>
     </div>
     <p class="fineprint">Second category for the same app: +$39 (max 2 categories per app). Early bird holds until 14 days before the event or the first 40 entries. Audience attendance is free. Category winners receive the official badge, a featured winner story, and a free Deep Dive next round; App of the Night takes the trophy. No cash prize is promised in round one — we never advertise a prize we don't hold. Refunds: full refund if your app fails pre-qualification or the event is cancelled; no refund once a qualified app has gone to judging (the review work is the product).</p>
     <p class="fineprint">🔒 <strong>Payments are processed securely by Stripe.</strong> You pay on Stripe's own page — we never see or store your card number. Stripe emails your receipt, and pre-qualification refunds are issued through Stripe.</p>
@@ -197,6 +199,13 @@
             <option>Growing — steady users/revenue</option>
           </select></div>
       </div>
+      <label for="f_pkg">Package *</label>
+      <select id="f_pkg" required>
+        <option value="">Choose…</option>
+        <option>The Review — $99 (early bird $79)</option>
+        <option>The Deep Dive — $199 (early bird $169)</option>
+        <option>The Studio — $349 (early bird $299)</option>
+      </select>
       <label class="chk"><input type="checkbox" id="f_cat2"> <span>Add a <strong>second category (+$39)</strong> — we'll confirm which one by email.</span></label>
       <label for="f_notes">Anything we should know? (optional)</label>
       <textarea id="f_notes" rows="3"></textarea>
@@ -220,6 +229,12 @@
 </footer>
 
 <script>
+function pickPkg(name){
+  var sel = document.getElementById('f_pkg');
+  for (var i = 0; i < sel.options.length; i++){
+    if (sel.options[i].text.indexOf(name) === 0){ sel.selectedIndex = i; break; }
+  }
+}
 document.getElementById('entryForm').addEventListener('submit', function(e){
   e.preventDefault();
   var btn = e.target.querySelector('button.submit');
@@ -232,6 +247,7 @@ document.getElementById('entryForm').addEventListener('submit', function(e){
     store_link: document.getElementById('f_store').value,
     one_sentence: document.getElementById('f_oneline').value,
     category: document.getElementById('f_cat').value,
+    package: document.getElementById('f_pkg').value,
     stage: document.getElementById('f_stage').value,
     second_category: document.getElementById('f_cat2').checked ? 'YES (+$39)' : 'No',
     notes: document.getElementById('f_notes').value,
