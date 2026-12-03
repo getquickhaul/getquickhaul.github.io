@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Become a Judge — App Night Live</title>
+<meta name="description" content="App Night Live judges are paid professionals: people who have shipped, run, funded, or professionally reviewed software. Apply to judge Edition 1, January 27, 2027.">
+<style>
+  :root{ --navy:#0b2a4a; --navy2:#123a63; --red:#c8102e; --gold:#f2b705; --ink:#1c2733; --mut:#5a6a7a; --bg:#f6f8fa; --card:#ffffff; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 18px;}
+  header.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%); color:#fff; padding:52px 0 44px; text-align:center;}
+  header.hero .kicker{color:var(--gold); font-weight:700; letter-spacing:2.5px; font-size:13px; text-transform:uppercase;}
+  header.hero h1{font-size:42px; line-height:1.1; margin:12px 0 6px;}
+  header.hero .sub{font-size:19px; color:#dbe6f2; max-width:640px; margin:10px auto 0;}
+  section{padding:38px 0 6px;}
+  h2{font-size:26px; color:var(--navy); margin-bottom:8px;}
+  h2 .bar{color:var(--red);}
+  p.lead{color:var(--mut); font-size:16.5px; margin-bottom:14px;}
+  ul.check{margin:8px 0 8px 4px;}
+  ul.check li{list-style:none; padding:5px 0 5px 28px; position:relative; font-size:15.5px;}
+  ul.check li::before{content:"✓"; position:absolute; left:2px; color:var(--red); font-weight:800;}
+  .fair{background:#fff8e1; border:1px solid var(--gold); border-radius:10px; padding:18px; margin:14px 0;}
+  .fair h3{color:var(--navy); margin-bottom:6px;}
+  .fair p{font-size:15px; color:var(--ink);}
+  form{background:var(--card); border:1px solid #e2e9f0; border-radius:12px; padding:24px; margin:16px 0 30px;}
+  form label{display:block; font-weight:600; font-size:14.5px; margin:14px 0 5px; color:var(--navy);}
+  form input, form select, form textarea{width:100%; padding:11px 12px; border:1px solid #c4d0dc; border-radius:8px; font-size:15.5px; font-family:inherit;}
+  form .row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media(max-width:560px){ form .row{grid-template-columns:1fr;} header.hero h1{font-size:34px;} }
+  .chk{display:flex; gap:9px; align-items:flex-start; margin-top:14px; font-size:14.5px;}
+  .chk input{width:auto; margin-top:3px;}
+  button.submit{background:var(--red); color:#fff; border:none; font-size:17px; font-weight:700; padding:14px 26px; border-radius:8px; width:100%; margin-top:20px; cursor:pointer;}
+  #ok{display:none; background:#e9f7ee; border:1px solid #9fd3ae; color:#14532d; border-radius:10px; padding:18px; margin:16px 0 30px; font-size:15.5px;}
+  #err{display:none; background:#fdecec; border:1px solid #f0b4b4; color:#7f1d1d; border-radius:10px; padding:14px; margin-top:14px; font-size:14.5px;}
+  footer{background:var(--navy); color:#cfe0f0; padding:30px 0 36px; margin-top:40px; text-align:center; font-size:14px;}
+  footer a{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">App Night Live · Edition 1 — January 27, 2027</div>
+    <h1>Judge the next generation of apps.</h1>
+    <p class="sub">Our judges are paid professionals — named, contracted, and on the record. If you have shipped, run, funded, or professionally reviewed software, there's a seat with your name on it.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2><span class="bar">|</span> The bar</h2>
+    <p class="lead">Judges qualify in the category they judge, by at least one of these:</p>
+    <ul class="check">
+      <li>You have <strong>shipped software</strong> — an app or product that's live in the world.</li>
+      <li>You <strong>run an app or software business</strong>, or have.</li>
+      <li>You have <strong>funded startups</strong> or evaluated them professionally.</li>
+      <li>You <strong>professionally review products</strong> — UX, product, design, or app-store growth.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> What we expect from a judge</h2>
+    <ul class="check">
+      <li><strong>Score the finalists</strong> in your category during the judging window (January 25–27) on the published rubric. An AI first pass does the initial screening — your hours go to the apps that matter, roughly 2–3 hours total.</li>
+      <li><strong>Co-sign the reports</strong> in your category. Your name stands behind the verdict.</li>
+      <li><strong>Recuse yourself</strong> from any app you have a tie to — a stake, a relationship, a competitor.</li>
+      <li><strong>Join the live show</strong> on January 27 (about 2 hours, virtual) when winners are announced.</li>
+      <li><strong>Keep entries confidential</strong> until the show.</li>
+    </ul>
+    <div class="fair">
+      <h3>🤝 Paid, contracted, independent</h3>
+      <p>Judges are paid a <strong>flat fee of $150 per edition</strong> ($250 for the head judge), agreed in a short written agreement and paid within 7 days after the show, when the signed reports are delivered. Your pay never depends on who wins — that independence is the whole point. Judges also receive named billing on the site and reports, and the Official Judge badge.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> Apply to judge</h2>
+    <form id="jform">
+      <div class="row">
+        <div><label for="j_name">Your name *</label><input id="j_name" required></div>
+        <div><label for="j_email">Email *</label><input id="j_email" type="email" required></div>
+      </div>
+      <div class="row">
+        <div><label for="j_phone">Phone (optional)</label><input id="j_phone" type="tel"></div>
+        <div><label for="j_cat">Category you'd judge *</label>
+          <select id="j_cat" required>
+            <option value="">Choose a category…</option>
+            <option>AI &amp; Productivity</option>
+            <option>Health &amp; Wellness</option>
+            <option>Finance &amp; Business Tools</option>
+            <option>Local Services / Food / Travel</option>
+            <option>Education &amp; Family</option>
+            <option>Lifestyle / Social / Entertainment</option>
+            <option>First-Time Founder</option>
+            <option>Community &amp; Social Impact</option>
+          </select>
+        </div>
+      </div>
+      <label for="j_exp">Your experience — what you've shipped, run, funded, or reviewed *</label>
+      <textarea id="j_exp" rows="4" required placeholder="e.g., Founded and sold a logistics SaaS; 10 years reviewing mobile UX for…"></textarea>
+      <label for="j_links">Links (LinkedIn, company, portfolio)</label>
+      <input id="j_links">
+      <div class="chk"><input type="checkbox" id="j_ok" required><span>I can serve in the January 25–27, 2027 window, I will recuse myself from any app I have a tie to, and I understand judging is a paid flat-fee role that never depends on who wins. *</span></div>
+      <button class="submit" type="submit">Submit Judge Application</button>
+      <div id="err">Something went wrong sending that. Please try again, or email us at hello@appnightlive.com.</div>
+    </form>
+    <div id="ok"><strong>Application received.</strong> Thank you — we review every judge application personally and reply from hello@appnightlive.com. If you're seated for Edition 1, the next step is the one-page judges' brief and the written agreement.</div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><a href="app-night.html">← Back to App Night Live</a> · <a href="app-night-panel.html">Join the user panel instead</a></p>
+    <p style="margin-top:8px;">Presented by GetQuickHaul · Operated by GetQuickHaul LLC, Weehawken NJ · hello@appnightlive.com</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('jform').addEventListener('submit', function(e){
+  e.preventDefault();
+  var data = {
+    _subject: 'App Night Live - Judge Application',
+    name: document.getElementById('j_name').value,
+    email: document.getElementById('j_email').value,
+    phone: document.getElementById('j_phone').value,
+    category: document.getElementById('j_cat').value,
+    experience: document.getElementById('j_exp').value,
+    links: document.getElementById('j_links').value
+  };
+  fetch('https://formsubmit.co/ajax/getquickhaul@gmail.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(data)
+  }).then(function(r){
+    if(r.ok){ document.getElementById('jform').style.display='none'; document.getElementById('ok').style.display='block'; window.scrollTo(0, document.getElementById('ok').offsetTop - 80); }
+    else { document.getElementById('err').style.display='block'; }
+  }).catch(function(){ document.getElementById('err').style.display='block'; });
+});
+</script>
+</body>
+</html>

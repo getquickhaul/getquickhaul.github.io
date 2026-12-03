@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the User Panel — App Night Live</title>
+<meta name="description" content="Get paid to try new apps in the industries you know. Register for the App Night Live user panel — we match you to apps by the industries on your registration.">
+<style>
+  :root{ --navy:#0b2a4a; --navy2:#123a63; --red:#c8102e; --gold:#f2b705; --ink:#1c2733; --mut:#5a6a7a; --bg:#f6f8fa; --card:#ffffff; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 18px;}
+  header.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%); color:#fff; padding:52px 0 44px; text-align:center;}
+  header.hero .kicker{color:var(--gold); font-weight:700; letter-spacing:2.5px; font-size:13px; text-transform:uppercase;}
+  header.hero h1{font-size:42px; line-height:1.1; margin:12px 0 6px;}
+  header.hero .sub{font-size:19px; color:#dbe6f2; max-width:640px; margin:10px auto 0;}
+  section{padding:38px 0 6px;}
+  h2{font-size:26px; color:var(--navy); margin-bottom:8px;}
+  h2 .bar{color:var(--red);}
+  p.lead{color:var(--mut); font-size:16.5px; margin-bottom:14px;}
+  ul.check{margin:8px 0 8px 4px;}
+  ul.check li{list-style:none; padding:5px 0 5px 28px; position:relative; font-size:15.5px;}
+  ul.check li::before{content:"✓"; position:absolute; left:2px; color:var(--red); font-weight:800;}
+  .fair{background:#fff8e1; border:1px solid var(--gold); border-radius:10px; padding:18px; margin:14px 0;}
+  .fair h3{color:var(--navy); margin-bottom:6px;}
+  .fair p{font-size:15px; color:var(--ink);}
+  form{background:var(--card); border:1px solid #e2e9f0; border-radius:12px; padding:24px; margin:16px 0 30px;}
+  form label{display:block; font-weight:600; font-size:14.5px; margin:14px 0 5px; color:var(--navy);}
+  form input, form select, form textarea{width:100%; padding:11px 12px; border:1px solid #c4d0dc; border-radius:8px; font-size:15.5px; font-family:inherit;}
+  form .row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media(max-width:560px){ form .row{grid-template-columns:1fr;} header.hero h1{font-size:34px;} }
+  .chk{display:flex; gap:9px; align-items:flex-start; margin-top:10px; font-size:14.5px;}
+  .chk input{width:auto; margin-top:3px;}
+  .cats-box{border:1px solid #e2e9f0; border-radius:10px; padding:8px 16px 14px; margin-top:6px;}
+  button.submit{background:var(--red); color:#fff; border:none; font-size:17px; font-weight:700; padding:14px 26px; border-radius:8px; width:100%; margin-top:20px; cursor:pointer;}
+  #ok{display:none; background:#e9f7ee; border:1px solid #9fd3ae; color:#14532d; border-radius:10px; padding:18px; margin:16px 0 30px; font-size:15.5px;}
+  #err{display:none; background:#fdecec; border:1px solid #f0b4b4; color:#7f1d1d; border-radius:10px; padding:14px; margin-top:14px; font-size:14.5px;}
+  footer{background:var(--navy); color:#cfe0f0; padding:30px 0 36px; margin-top:40px; text-align:center; font-size:14px;}
+  footer a{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">App Night Live · User Panel</div>
+    <h1>Get paid to try new apps — in the world you know.</h1>
+    <p class="sub">Expert judges score the craft. The user panel delivers the verdict of real life. Nurses test the health apps. Drivers test the transport apps. You test the apps from YOUR industry — because you put it on your registration, and we match by it.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2><span class="bar">|</span> How the panel works</h2>
+    <ul class="check">
+      <li><strong>Register once</strong> — tell us what you do and which kinds of apps you want to test.</li>
+      <li><strong>We match by industry</strong> — when a finalist app lands in one of your areas, you get the call. Founders know their app was tested by people who understand their industry.</li>
+      <li><strong>Actually use the app</strong> — about 20 minutes each, up to 3 apps per edition — then file a short, structured report: does it work, would you keep it, what frustrated you.</li>
+      <li><strong>Your words reach the founder</strong> — published with your first name inside the app's official report, in the "What real users found" section.</li>
+    </ul>
+    <div class="fair">
+      <h3>🤝 The deal</h3>
+      <p>Panelists receive a <strong>$25 stipend per edition</strong> (for testing up to 3 finalist apps), paid after the edition closes, plus the Founding User Panel badge. No experience in tech needed — your experience in your own industry IS the qualification. Panelists never score and never pick winners; the judges decide. Honest reports only: if an app is bad, the report says so.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="bar">|</span> Register for the panel</h2>
+    <form id="pform">
+      <div class="row">
+        <div><label for="p_name">Your name *</label><input id="p_name" required></div>
+        <div><label for="p_email">Email *</label><input id="p_email" type="email" required></div>
+      </div>
+      <div class="row">
+        <div><label for="p_job">What do you do? *</label><input id="p_job" required placeholder="e.g., ER nurse, truck driver, 4th-grade teacher, gamer"></div>
+        <div><label for="p_phone_type">Your phone *</label>
+          <select id="p_phone_type" required>
+            <option value="">Choose…</option>
+            <option>iPhone</option>
+            <option>Android</option>
+            <option>Both</option>
+          </select>
+        </div>
+      </div>
+      <label>Which kinds of apps do you want to test? (check all that fit your world) *</label>
+      <div class="cats-box">
+        <div class="chk"><input type="checkbox" class="pcat" value="Health & Wellness"><span>Health &amp; Wellness</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Games & Entertainment"><span>Games &amp; Entertainment</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Transport, Delivery & Logistics"><span>Transport, Delivery &amp; Logistics</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Finance & Money"><span>Finance &amp; Money</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Business & Productivity Tools"><span>Business &amp; Productivity Tools</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Education & Kids/Family"><span>Education &amp; Kids / Family</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Food, Travel & Local Services"><span>Food, Travel &amp; Local Services</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Social & Lifestyle"><span>Social &amp; Lifestyle</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="AI Tools"><span>AI Tools</span></div>
+        <div class="chk"><input type="checkbox" class="pcat" value="Community & Causes"><span>Community &amp; Causes</span></div>
+      </div>
+      <label for="p_notes">Anything else we should know? (optional)</label>
+      <textarea id="p_notes" rows="3"></textarea>
+      <div class="chk"><input type="checkbox" id="p_ok" required><span>I understand panelists test honestly, file the short report on time, are paid a $25 stipend per edition, and never pick the winners. *</span></div>
+      <button class="submit" type="submit">Register for the User Panel</button>
+      <div id="err">Something went wrong sending that. Please try again, or email us at hello@appnightlive.com.</div>
+    </form>
+    <div id="ok"><strong>You're on the panel list.</strong> When a finalist app matches the industries on your registration, we'll email you from hello@appnightlive.com with the app and the report form. First edition: January 27, 2027 (testing window January 25–27).</div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><a href="app-night.html">← Back to App Night Live</a> · <a href="app-night-judges.html">Apply to be a judge instead</a></p>
+    <p style="margin-top:8px;">Presented by GetQuickHaul · Operated by GetQuickHaul LLC, Weehawken NJ · hello@appnightlive.com</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('pform').addEventListener('submit', function(e){
+  e.preventDefault();
+  var cats = [];
+  document.querySelectorAll('.pcat:checked').forEach(function(c){ cats.push(c.value); });
+  if(!cats.length){ document.getElementById('err').style.display='block'; document.getElementById('err').textContent='Please check at least one kind of app you want to test.'; return; }
+  var data = {
+    _subject: 'App Night Live - Panel Registration',
+    name: document.getElementById('p_name').value,
+    email: document.getElementById('p_email').value,
+    occupation: document.getElementById('p_job').value,
+    phone_type: document.getElementById('p_phone_type').value,
+    test_categories: cats.join(', '),
+    notes: document.getElementById('p_notes').value
+  };
+  fetch('https://formsubmit.co/ajax/getquickhaul@gmail.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(data)
+  }).then(function(r){
+    if(r.ok){ document.getElementById('pform').style.display='none'; document.getElementById('ok').style.display='block'; window.scrollTo(0, document.getElementById('ok').offsetTop - 80); }
+    else { document.getElementById('err').style.display='block'; }
+  }).catch(function(){ document.getElementById('err').style.display='block'; });
+});
+</script>
+</body>
+</html>
