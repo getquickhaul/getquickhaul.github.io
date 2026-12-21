@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>App Night Live — Get Your App Judged by Real Experts | Presented by GetQuickHaul</title>
-<meta name="description" content="App Night Live is a virtual showcase where founders enter their app by category, get a real scored feedback report from named judges, and finalists demo live. Every entrant gets the report — win or lose.">
+<title>App Night Live — Your App, On Stage, Judged Live | Presented by GetQuickHaul.net</title>
+<meta name="description" content="You built an app and launched it to silence. App Night Live puts it on stage in front of real judges and a founder audience — and hands you a signed, scored report with your top 3 fixes. Win or lose, you walk away knowing. Edition 1: January 27, 2027.">
 <style>
   :root{ --navy:#0b2a4a; --navy2:#123a63; --red:#c8102e; --gold:#f2b705; --ink:#1c2733; --mut:#5a6a7a; --bg:#f6f8fa; --card:#ffffff; }
   *{box-sizing:border-box; margin:0; padding:0;}
@@ -14,11 +14,20 @@
   header.hero .kicker{color:var(--gold); font-weight:700; letter-spacing:2.5px; font-size:13px; text-transform:uppercase;}
   header.hero h1{font-size:46px; line-height:1.1; margin:12px 0 6px;}
   header.hero h1 .gold{color:var(--gold);}
-  header.hero .sub{font-size:19px; color:#dbe6f2; max-width:640px; margin:10px auto 0;}
+  header.hero .headline{font-size:34px; line-height:1.2; font-weight:800; max-width:700px; margin:16px auto 0;}
+  header.hero .headline .gold{color:var(--gold);}
+  header.hero .sub{font-size:19px; color:#dbe6f2; max-width:640px; margin:12px auto 0;}
   header.hero .meta{margin-top:18px; font-size:15px; color:#fff;}
   header.hero .meta span{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); padding:5px 12px; border-radius:20px; margin:0 4px; display:inline-block;}
   .cta{display:inline-block; background:var(--red); color:#fff; font-weight:700; font-size:17px; padding:13px 30px; border-radius:8px; text-decoration:none; margin-top:24px;}
   .pbox .pbtn{display:inline-block; margin-top:12px; background:var(--red); color:#fff; font-weight:700; font-size:15px; padding:9px 18px; border-radius:8px; text-decoration:none;}
+  .earlybird{background:var(--gold); color:var(--navy); text-align:center; padding:16px 18px; font-size:16.5px;}
+  .earlybird strong{font-size:18px;}
+  .earlybird .eb-cta{display:inline-block; background:var(--red); color:#fff; font-weight:700; font-size:15px; padding:8px 20px; border-radius:8px; text-decoration:none; margin-left:10px;}
+  .cred{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:14px 0 4px;}
+  .cred .cstat{background:var(--card); border:1px solid #e2e9f0; border-radius:10px; padding:16px; text-align:center;}
+  .cred .cstat .big{font-size:26px; font-weight:800; color:var(--navy);}
+  .cred .cstat p{font-size:13.5px; color:var(--mut); margin-top:2px;}
   section{padding:38px 0 6px;}
   h2{font-size:26px; color:var(--navy); margin-bottom:8px;}
   h2 .bar{color:var(--red);}
@@ -27,6 +36,10 @@
   .card{background:var(--card); border:1px solid #e2e9f0; border-top:4px solid var(--gold); border-radius:10px; padding:18px;}
   .card h3{font-size:17px; color:var(--navy); margin-bottom:5px;}
   .card p{font-size:14.5px; color:var(--mut);}
+  .judge{background:var(--card); border:1px solid #e2e9f0; border-radius:10px; padding:20px; text-align:center;}
+  .judge .photo{width:84px; height:84px; border-radius:50%; background:var(--bg); border:2px dashed #c4d0dc; margin:0 auto 10px; display:flex; align-items:center; justify-content:center; font-size:30px; color:var(--mut);}
+  .judge h3{font-size:16.5px; color:var(--navy); margin-bottom:4px;}
+  .judge p{font-size:14px; color:var(--mut);}
   .steps{counter-reset:step; margin:10px 0;}
   .steps li{list-style:none; background:var(--card); border:1px solid #e2e9f0; border-radius:10px; padding:14px 16px 14px 58px; position:relative; margin-bottom:10px; font-size:15.5px;}
   .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:14px; top:12px; width:30px; height:30px; background:var(--navy); color:#fff; border-radius:50%; text-align:center; line-height:30px; font-weight:700;}
@@ -48,7 +61,7 @@
   form label{display:block; font-weight:600; font-size:14.5px; margin:14px 0 5px; color:var(--navy);}
   form input, form select, form textarea{width:100%; padding:11px 12px; border:1px solid #c4d0dc; border-radius:8px; font-size:15.5px; font-family:inherit;}
   form .row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
-  @media(max-width:560px){ form .row{grid-template-columns:1fr;} header.hero h1{font-size:36px;} }
+  @media(max-width:560px){ form .row{grid-template-columns:1fr;} header.hero h1{font-size:36px;} header.hero .headline{font-size:27px;} }
   .chk{display:flex; gap:9px; align-items:flex-start; margin-top:14px; font-size:14.5px;}
   .chk input{width:auto; margin-top:3px;}
   button.submit{background:var(--red); color:#fff; border:none; font-size:17px; font-weight:700; padding:14px 26px; border-radius:8px; width:100%; margin-top:20px; cursor:pointer;}
@@ -65,18 +78,43 @@
 </head>
 <body>
 
+<!-- DRAFT — App Night Live entry page rewrite, prepared Dec 20, 2026 for Manuel's approval.
+     DO NOT PUBLISH until Manuel approves. Built from the live page (app-night.html)
+     in response to Markus's advisor review of Dec 20, 2026.
+     Standing-rule audit Dec 20 evening: GetQuickHaul.net attached throughout,
+     footer booking link national (.net, not NJ), hometown removed. -->
+
 <header class="hero">
   <div class="wrap">
-    <div class="kicker">Presented by GetQuickHaul</div>
+    <div class="kicker">Presented by GetQuickHaul.net</div>
     <img src="app-night-live-logo-hero.png" alt="App Night Live" style="max-width:540px;width:92%;height:auto;margin:10px auto 2px;display:block;">
     <h1 style="position:absolute;left:-9999px;">App Night Live</h1>
-    <p class="sub">You built an app. Now find out if it's good — from real experts, in writing.</p>
-    <div class="meta"><span>🌐 Virtual — join from anywhere</span><span>📅 First edition: January 2027</span><span>🏆 8 categories + App of the Night</span></div>
+    <p class="headline">Your app deserves an audience — <span class="gold">not silence.</span></p>
+    <p class="sub">You built it at 2 AM. You launched it to crickets. App Night Live puts your app on a stage, in front of real judges and a founder audience — and hands you the truth about it, in writing, signed. Win or lose, you walk away knowing exactly what to fix next.</p>
+    <div class="meta"><span>🌐 Virtual — join from anywhere</span><span>📅 Edition 1: Wednesday, January 27, 2027</span><span>🏆 8 categories + App of the Night</span></div>
     <br><a class="cta" href="#enter">Enter Your App</a>
   </div>
 </header>
 
+<div class="earlybird">
+  <div class="wrap">
+    ⏰ <strong>Early bird ends January 10, 2027:</strong> The Review is <strong>$79</strong> (regular $99 — save $20). Entries close <strong>January 25</strong> — after that, your app waits for the next edition. <a class="eb-cta" href="#enter">Enter at the early-bird price</a>
+  </div>
+</div>
+
 <div class="wrap">
+
+  <section>
+    <h2><span class="bar">|</span> This is real — here's the proof</h2>
+    <p class="lead">App Night Live is presented by GetQuickHaul.net, a working delivery platform whose app is live on the App Store right now — built and run by a founder who launched into the same silence you're in. No rented stage, no borrowed credibility. Check it yourself:</p>
+    <div class="cred">
+      <div class="cstat"><div class="big">Live</div><p>on the Apple App Store — <a href="https://apps.apple.com/us/app/id6823931211">see GetQuickHaul.net there</a></p></div>
+      <div class="cstat"><div class="big">5.0 ★</div><p>App Store rating (3 ratings, Dec 2026)</p></div>
+      <div class="cstat"><div class="big">40+</div><p>first-time downloads in the app's first weeks (Dec 2026)</p></div>
+      <div class="cstat"><div class="big">3</div><p>driver areas onboarding — New Jersey, Florida &amp; Nashville</p></div>
+    </div>
+    <p class="fineprint">It is a real platform at <a href="https://getquickhaul.net">GetQuickHaul.net</a>: real customers, real drivers signing on, real deliveries every week. App Night Live is what its founder wished existed on his own launch day.</p>
+  </section>
 
   <section>
     <h2><span class="bar">|</span> What you get</h2>
@@ -86,6 +124,24 @@
       <div class="card"><h3>🎤 The Stage</h3><p>Finalists demo live on App Night Live, 5 minutes in front of judges and a founder audience.</p></div>
       <div class="card"><h3>🏆 The Win — and The Ladder</h3><p>One winner per category, plus one App of the Night. Winners get the badge, the press — and advancement: our signed letter of recommendation plus a ready-to-file Apple featuring nomination kit, and our active pitch of your app to the bigger stages we build relationships with. App Night Live is the first rung; the best apps climb through us.</p></div>
     </div>
+  </section>
+
+  <!-- TESTIMONIALS: This is where real quotes go AFTER Edition 1 — from entrants and
+       judges, with their names and app names, only with their permission.
+       Do NOT publish invented or placeholder quotes here. -->
+
+  <section>
+    <h2><span class="bar">|</span> Meet the judges</h2>
+    <p class="lead">Every App Night Live judge is <strong>named, paid, and signs their reports</strong> — no anonymous panels, no favors. Judges for Edition 1 are being confirmed now, and their names and faces land on this page the moment they sign on — before entries close, so you know exactly who is judging your app before it counts.</p>
+    <!-- JUDGES: Add each confirmed judge here as a .judge card — real photo, full name,
+         one-line credential. Names go in ONLY after that judge has confirmed in writing.
+         The proposed bench has NOT confirmed yet — do not fill these in from the bench list. -->
+    <div class="grid">
+      <div class="judge"><div class="photo">⚖️</div><h3>Judges to be announced</h3><p>Edition 1 panel — confirmations in progress. Watch this page; names appear here as each judge signs on.</p></div>
+      <div class="judge"><div class="photo">⚖️</div><h3>Judges to be announced</h3><p>Paid professionals — people who have shipped, run, funded, or professionally reviewed software.</p></div>
+      <div class="judge"><div class="photo">⚖️</div><h3>Judges to be announced</h3><p>Plus a panel of real users from your category — nurses try the health apps, drivers try the transport apps.</p></div>
+    </div>
+    <p class="fineprint">Want a seat at this table? Judges are contracted and paid a flat fee per edition — <a href="app-night-judges.html">apply to judge</a>.</p>
   </section>
 
   <section>
@@ -147,9 +203,9 @@
 
   <section>
     <h2><span class="bar">|</span> Entry packages</h2>
-    <p style="margin-bottom:12px;">Every package is judged in the same pool, on the same rubric, by the same judges. A bigger package buys you more feedback — <strong>never a better chance to win.</strong></p>
+    <p style="margin-bottom:12px;">Every package is judged in the same pool, on the same rubric, by the same judges. A bigger package buys you more feedback — <strong>never a better chance to win.</strong> Early-bird prices hold until <strong>January 10, 2027</strong>.</p>
     <div class="price">
-      <div class="pbox hot"><div class="lbl">The Review</div><div class="amt">$99</div><p>Early bird $79. One category · the full scored report, signed by the judges · top 3 fixes · private category standing · winner eligibility · report within 7 days.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Review')">Enter with The Review</a></div>
+      <div class="pbox hot"><div class="lbl">The Review</div><div class="amt">$99</div><p>Early bird $79 — until January 10. One category · the full scored report, signed by the judges · top 3 fixes · private category standing · winner eligibility · report within 7 days.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Review')">Enter with The Review</a></div>
       <div class="pbox"><div class="lbl">The Deep Dive</div><div class="amt">$199</div><p>Early bird $169. Everything in The Review, plus screen-by-screen notes, a store-listing teardown, a 20-minute call with a judge, and your report in 48 hours.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Deep Dive')">Enter with The Deep Dive</a></div>
       <div class="pbox"><div class="lbl">The Studio</div><div class="amt">$349</div><p>Early bird $299. Two apps, each with the full Deep Dive, plus one combined 30-minute strategy call.</p><a class="pbtn" href="#enter" onclick="pickPkg('The Studio')">Enter with The Studio</a></div>
     </div>
@@ -161,15 +217,15 @@
     <h2><span class="bar">|</span> Who's behind this</h2>
     <div class="fair">
       <h3>Hosted by a founder, for founders</h3>
-      <p>App Night Live is run by <strong>Manuel Jomarron</strong>, founder of GetQuickHaul — a retired driver who built a real app, got it approved on the App Store, and knows exactly how it feels to launch into silence and wonder if anyone will ever give you a straight answer about your app. That's why this exists. The host's app is never a contestant — it appears only in a short showcase slot.</p>
+      <p>App Night Live is run by <strong>Manuel Jomarron</strong>, founder of GetQuickHaul.net — a retired driver who built a real app, got it approved on the App Store, and knows exactly how it feels to launch into silence and wonder if anyone will ever give you a straight answer about your app. That's why this exists. The host's app is never a contestant — it appears only in a short showcase slot.</p>
       <p><strong>Neighbors helping neighbors:</strong> founders get a fair stage and a certificate a whole panel stands behind; judges and user panels get paid for real work; good ideas get helped out into the market. Everybody at this table eats — that's the model.</p>
-      <p style="margin-top:8px;">Proof, not promises: the GetQuickHaul app is live on the <a href="https://apps.apple.com/us/app/id6823931211">App Store</a> right now. App Night Live is operated by <strong>GetQuickHaul LLC</strong>, Weehawken, New Jersey. Questions: hello@appnightlive.com · (551) 233-8583.</p>
+      <p style="margin-top:8px;">Proof, not promises: the GetQuickHaul.net app is live on the <a href="https://apps.apple.com/us/app/id6823931211">App Store</a> right now. App Night Live is operated by <strong>GetQuickHaul LLC</strong>. Questions: hello@appnightlive.com · (551) 233-8583.</p>
     </div>
   </section>
 
   <section id="enter">
     <h2><span class="bar">|</span> Enter your app</h2>
-    <p class="lead">Fill this in and we'll email your secure payment link to complete the entry. Submitting the form costs nothing.</p>
+    <p class="lead">Fill this in and we'll email your secure payment link to complete the entry. Submitting the form costs nothing. Enter before <strong>January 10, 2027</strong> to lock the early-bird price — entries close <strong>January 25</strong>.</p>
     <form id="entryForm">
       <div class="row">
         <div><label for="f_name">Your name *</label><input id="f_name" required autocomplete="name"></div>
@@ -233,9 +289,9 @@
 
 <footer>
   <div class="wrap">
-    <img src="logo-van-net-1024.png" alt="GetQuickHaul"><br><br>
+    <img src="logo-van-net-1024.png" alt="GetQuickHaul.net"><br><br>
     App Night Live is presented by <strong>GetQuickHaul LLC</strong> — the community cargo platform.<br>
-    Book a pickup at <a href="https://getquickhaulnj.com">GetQuickHaulNJ.com</a> · Download the app: <a href="https://apps.apple.com/us/app/id6823931211">App Store</a><br>
+    Book a pickup at <a href="https://getquickhaul.net">GetQuickHaul.net</a> · Download the app: <a href="https://apps.apple.com/us/app/id6823931211">App Store</a><br>
     👉 Follow @getquickhaulnj
   </div>
 </footer>
