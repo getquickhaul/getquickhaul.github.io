@@ -186,7 +186,7 @@
     h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.035em; margin-bottom: 0; }
     .section-head p { margin: 0; color: var(--muted); max-width: 660px; }
     .services { background: var(--surface); }
-    .service-list { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .service-list { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .service { padding: 32px; border-right: 1px solid var(--line); }
     .service:last-child { border-right: 0; }
     .service svg { color: var(--blue); margin-bottom: 22px; }
@@ -895,7 +895,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 data-i18n="svc.h2">Right-sized help for local deliveries.</h2>
-          <p data-i18n="svc.intro">GetQuickHaul focuses on jobs that fit a cargo van—without the overhead or complexity of a full moving crew.</p>
+          <p data-i18n="svc.intro">GetQuickHaul handles everything from packages that fit a cargo van to full house and apartment moves with a box truck and two movers — right-sized help for every job.</p>
         </div>
         <div class="service-list">
           <article class="service">
@@ -912,6 +912,11 @@
             <svg width="35" height="35" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h14v16H5z" stroke="currentColor" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="2"/></svg>
             <h3 data-i18n="svc.3t">Instant, itemized pricing</h3>
             <p data-i18n="svc.3p">Enter the addresses to calculate driving mileage and see the base, mileage and extra-stop charges before booking.</p>
+          </article>
+          <article class="service">
+            <svg width="35" height="35" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 11 9-7 9 7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 10v10h14V10M9 20v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <h3 data-i18n="svc.4t">Full moves</h3>
+            <p data-i18n="svc.4p">Moving house or apartment? Our 24–26 ft box trucks come with the truck and two movers included. Moves are $120 per hour with a 3-hour minimum, plus $4 per mile from pickup to drop-off. Call (551) 233-8583 to book your move.</p>
           </article>
         </div>
       </div>
@@ -2028,11 +2033,11 @@
         <div>
           <details open>
             <summary data-i18n="faq.q1">What kinds of jobs do you handle?</summary>
-            <p data-i18n="faq.a1">GetQuickHaul handles packages, boxes and small loads that fit safely in a cargo van.</p>
+            <p data-i18n="faq.a1">GetQuickHaul handles packages, boxes and small loads that fit safely in a cargo van — and full house and apartment moves with our 24–26 ft box trucks.</p>
           </details>
           <details>
             <summary data-i18n="faq.q2">Do you handle full-house moves?</summary>
-            <p data-i18n="faq.a2">No. The service is focused on smaller pickup and delivery jobs rather than large moves.</p>
+            <p data-i18n="faq.a2">Yes. We now handle full moves with 24–26 ft box trucks — truck and two movers included. Moves are $120 per hour with a 3-hour minimum, plus $4 per mile from pickup to drop-off. Call or text (551) 233-8583 to book your move.</p>
           </details>
           <details>
             <summary data-i18n="faq.q3">How is my price calculated?</summary>
@@ -2073,7 +2078,7 @@
       <div class="wrap">
         <p class="eyebrow" data-i18n="about.eyebrow">About GetQuickHaul</p>
         <h2 id="about-title" data-i18n="about.h2">GetQuickHaul — Pickup &amp; Delivery Service in Weehawken, NJ</h2>
-        <p data-i18n="about.p1">GetQuickHaul provides fast, careful pickup and delivery for packages, small loads, furniture, and store or warehouse pickups across Weehawken, Hudson County, North Jersey, and the New York City metro area. Book online in minutes and get an instant price before you confirm: $45 covers the first 5 miles, then $3 per mile after that, door to door. Extra stops are $15 each, a helper (second pair of hands) is +$35 when the job needs one, and deliveries to New York City include a $25 toll surcharge. We are open 7 AM to 7 PM every day; pickups outside those hours carry a $15 after-hours charge for new customers.</p>
+        <p data-i18n="about.p1">GetQuickHaul provides fast, careful pickup and delivery for packages, small loads, furniture, full moves, and store or warehouse pickups across Weehawken, Hudson County, North Jersey, and the New York City metro area. Book online in minutes and get an instant price before you confirm: $45 covers the first 5 miles, then $3 per mile after that, door to door. Extra stops are $15 each, a helper (second pair of hands) is +$35 when the job needs one, and deliveries to New York City include a $25 toll surcharge. We are open 7 AM to 7 PM every day; pickups outside those hours carry a $15 after-hours charge for new customers.</p>
         <h3 data-i18n="about.h3a">What we deliver</h3>
         <ul class="about-list">
           <li data-i18n="about.li1">Package &amp; parcel delivery</li>
@@ -2081,6 +2086,7 @@
           <li data-i18n="about.li3">Store, warehouse &amp; marketplace pickups</li>
           <li data-i18n="about.li4">Business deliveries on a repeat schedule</li>
           <li data-i18n="about.li5">Driver opportunities — owner-operators earn 80% of every fare</li>
+          <li data-i18n="about.li6">Full house &amp; apartment moves — box truck and two movers included</li>
         </ul>
         <h3 data-i18n="about.h3b">Where we deliver</h3>
         <p data-i18n="about.p2">Weehawken, Union City, West New York, Hoboken, Jersey City, Secaucus, North Bergen, Guttenberg and surrounding Hudson County and North Jersey communities, plus the NYC metro — and more cities opening soon across the country.</p>
@@ -2163,8 +2169,10 @@
         "svc.2t": "Small local loads",
         "svc.3p": "Enter the addresses to calculate driving mileage and see the base, mileage and extra-stop charges before booking.",
         "svc.3t": "Instant, itemized pricing",
+        "svc.4p": "Moving house or apartment? Our 24–26 ft box trucks come with the truck and two movers included. Moves are $120 per hour with a 3-hour minimum, plus $4 per mile from pickup to drop-off. Call (551) 233-8583 to book your move.",
+        "svc.4t": "Full moves",
         "svc.h2": "Right-sized help for local deliveries.",
-        "svc.intro": "GetQuickHaul focuses on jobs that fit a cargo van—without the overhead or complexity of a full moving crew.",
+        "svc.intro": "GetQuickHaul handles everything from packages that fit a cargo van to full house and apartment moves with a box truck and two movers — right-sized help for every job.",
         "area.h2": "Pickups in your area. Delivery anywhere.",
         "area.p": "Enter your pickup and drop-off and see your price before you book. We pick up in every city where a GetQuickHaul driver is on the road — and from there, we can deliver anywhere, priced by driving miles. If your pickup area isn't open yet, the booking will tell you right away — and new cities open as drivers register and clear.",
         "area.metroLine": "Plus pickups across the NYC metro & North Jersey — and more cities opening soon across the country",
@@ -2564,8 +2572,8 @@
         "drv.wstep2": "<strong>Your vehicle</strong> — what you drive.",
         "drv.wstep3": "<strong>Documents</strong> — your license, registration and insurance, sent by email.",
         "drv.wstep4": "<strong>Review</strong> — one last look, then submit.",
-        "faq.a1": "GetQuickHaul handles packages, boxes and small loads that fit safely in a cargo van.",
-        "faq.a2": "No. The service is focused on smaller pickup and delivery jobs rather than large moves.",
+        "faq.a1": "GetQuickHaul handles packages, boxes and small loads that fit safely in a cargo van — and full house and apartment moves with our 24–26 ft box trucks.",
+        "faq.a2": "Yes. We now handle full moves with 24–26 ft box trucks — truck and two movers included. Moves are $120 per hour with a 3-hour minimum, plus $4 per mile from pickup to drop-off. Call or text (551) 233-8583 to book your move.",
         "faq.a3": "The door-to-door quote is $45 for the first 5 miles, then $3 for each additional mile. Extra stops are $15 each. A helper (second pair of hands) is +$35 when the job needs one, quoted up front. A $25 NYC toll surcharge applies when the route crosses the Hudson to or from Manhattan. Pickups before 7 AM or after 7 PM have a $15 after-hours surge.",
         "faq.a4": "You can pay three ways: by card or debit card — we send you a secure payment link for your exact trip total before your trip; with Cash App ($GetQuickHaul); or COD (cash or check), collected before unloading. Nothing is due when you book — payment happens once your booking is confirmed.",
         "faq.a5": "GetQuickHaul will not carry appliances; illegal or stolen goods; controlled substances; firearms or ammunition; hazardous, flammable or explosive materials; or anything unsafe to transport. We may inspect or refuse a load.",
@@ -2591,8 +2599,9 @@
         "about.li3": "Store, warehouse & marketplace pickups",
         "about.li4": "Business deliveries on a repeat schedule",
         "about.li5": "Driver opportunities — owner-operators earn 80% of every fare",
+        "about.li6": "Full house & apartment moves — box truck and two movers included",
         "about.note": "Please note: we do not move appliances.",
-        "about.p1": "GetQuickHaul provides fast, careful pickup and delivery for packages, small loads, furniture, and store or warehouse pickups across Weehawken, Hudson County, North Jersey, and the New York City metro area. Book online in minutes and get an instant price before you confirm: $45 covers the first 5 miles, then $3 per mile after that, door to door. Extra stops are $15 each, a helper (second pair of hands) is +$35 when the job needs one, and deliveries to New York City include a $25 toll surcharge. We are open 7 AM to 7 PM every day; pickups outside those hours carry a $15 after-hours charge for new customers.",
+        "about.p1": "GetQuickHaul provides fast, careful pickup and delivery for packages, small loads, furniture, full moves, and store or warehouse pickups across Weehawken, Hudson County, North Jersey, and the New York City metro area. Book online in minutes and get an instant price before you confirm: $45 covers the first 5 miles, then $3 per mile after that, door to door. Extra stops are $15 each, a helper (second pair of hands) is +$35 when the job needs one, and deliveries to New York City include a $25 toll surcharge. We are open 7 AM to 7 PM every day; pickups outside those hours carry a $15 after-hours charge for new customers.",
         "about.p2": "Weehawken, Union City, West New York, Hoboken, Jersey City, Secaucus, North Bergen, Guttenberg and surrounding Hudson County and North Jersey communities, plus the NYC metro — and more cities opening soon across the country.",
         "footer.p": "GetQuickHaul is a service operated by GetQuickHaul LLC.",
         "dock.aria": "Quick contact",
@@ -2714,8 +2723,10 @@
         "svc.2t": "Cargas locales pequeñas",
         "svc.3p": "Ingresa las direcciones para calcular las millas del recorrido y ver los cargos de base, millaje y paradas extra antes de reservar.",
         "svc.3t": "Precios instantáneos y detallados",
+        "svc.4p": "¿Se muda de casa o apartamento? Nuestros camiones caja de 24–26 pies vienen con el camión y dos ayudantes incluidos. Las mudanzas cuestan $120 por hora con un mínimo de 3 horas, más $4 por milla desde la recogida hasta la entrega. Llame al (551) 233-8583 para reservar su mudanza.",
+        "svc.4t": "Mudanzas completas",
         "svc.h2": "Ayuda a la medida para entregas locales.",
-        "svc.intro": "GetQuickHaul se enfoca en trabajos que caben en una furgoneta de carga, sin los costos ni la complejidad de un equipo completo de mudanza.",
+        "svc.intro": "GetQuickHaul maneja todo, desde paquetes que caben en una furgoneta de carga hasta mudanzas completas de casas y apartamentos con un camión caja y dos ayudantes: la ayuda justa para cada trabajo.",
         "area.h2": "Recogidas en tu área. Entregas a cualquier lugar.",
         "area.p": "Ingresa tu recogida y tu entrega y mira tu precio antes de reservar. Recogemos en cada ciudad donde un conductor de GetQuickHaul está en la calle — y desde ahí, podemos entregar en cualquier lugar, con precio por millas recorridas. Si tu zona de recogida aún no está abierta, la reserva te lo dirá de inmediato — y nuevas ciudades se abren a medida que los conductores se registran y son aprobados.",
         "area.metroLine": "Además, recogidas en toda el área metropolitana de NYC y el norte de New Jersey — y más ciudades abrirán pronto en todo el país",
@@ -3115,8 +3126,8 @@
         "drv.wstep2": "<strong>Tu vehículo</strong>: lo que conduces.",
         "drv.wstep3": "<strong>Documentos</strong>: tu licencia, registro y seguro, enviados por correo electrónico.",
         "drv.wstep4": "<strong>Revisión</strong>: un último vistazo y luego enviar.",
-        "faq.a1": "GetQuickHaul maneja paquetes, cajas y cargas pequeñas que caben de forma segura en una furgoneta de carga.",
-        "faq.a2": "No. El servicio se enfoca en trabajos de recogida y entrega más pequeños, no en mudanzas grandes.",
+        "faq.a1": "GetQuickHaul maneja paquetes, cajas y cargas pequeñas que caben de forma segura en una furgoneta de carga — y mudanzas completas de casas y apartamentos con nuestros camiones caja de 24–26 pies.",
+        "faq.a2": "Sí. Ahora hacemos mudanzas completas con camiones caja de 24–26 pies, con el camión y dos ayudantes incluidos. Las mudanzas cuestan $120 por hora con un mínimo de 3 horas, más $4 por milla desde la recogida hasta la entrega. Llame o escriba al (551) 233-8583 para reservar su mudanza.",
         "faq.a3": "La cotización puerta a puerta es de $45 por las primeras 5 millas y luego $3 por cada milla adicional. Las paradas extra cuestan $15 cada una. Un ayudante (un segundo par de manos) cuesta +$35 cuando el trabajo lo necesita, cotizado por adelantado. Se aplica un recargo de $25 por peaje de NYC cuando la ruta cruza el Hudson hacia o desde Manhattan. Las recogidas antes de las 7 AM o después de las 7 PM tienen un recargo de $15 fuera de horario.",
         "faq.a4": "Puedes pagar de tres maneras: con tarjeta de crédito o débito — te enviamos un enlace de pago seguro por el total exacto de tu viaje antes del viaje; con Cash App ($GetQuickHaul); o COD (efectivo o cheque), que se cobra antes de descargar. No debes nada al reservar — el pago se realiza una vez confirmada tu reserva.",
         "faq.a5": "GetQuickHaul no transportará electrodomésticos; artículos ilegales o robados; sustancias controladas; armas de fuego o municiones; materiales peligrosos, inflamables o explosivos; ni nada que no sea seguro transportar. Podemos inspeccionar o rechazar una carga.",
@@ -3142,8 +3153,9 @@
         "about.li3": "Recogidas en tiendas, almacenes y marketplaces",
         "about.li4": "Entregas comerciales con programación repetida",
         "about.li5": "Oportunidades para conductores: los propietarios-operadores ganan el 80% de cada tarifa",
+        "about.li6": "Mudanzas completas de casas y apartamentos — camión caja y dos ayudantes incluidos",
         "about.note": "Ten en cuenta: no transportamos electrodomésticos.",
-        "about.p1": "GetQuickHaul ofrece recogida y entrega rápida y cuidadosa de paquetes, cargas pequeñas, muebles y recogidas en tiendas o almacenes en Weehawken, el condado de Hudson, el norte de New Jersey y el área metropolitana de la ciudad de Nueva York. Reserva en línea en minutos y obtén un precio instantáneo antes de confirmar: $45 cubren las primeras 5 millas y luego $3 por milla, puerta a puerta. Las paradas extra cuestan $15 cada una, un ayudante (un segundo par de manos) cuesta +$35 cuando el trabajo lo necesita, y las entregas a la ciudad de Nueva York incluyen un recargo de $25 por peaje. Abrimos de 7 AM a 7 PM todos los días; las recogidas fuera de ese horario tienen un cargo de $15 fuera de horario para clientes nuevos.",
+        "about.p1": "GetQuickHaul ofrece recogida y entrega rápida y cuidadosa de paquetes, cargas pequeñas, muebles, mudanzas completas y recogidas en tiendas o almacenes en Weehawken, el condado de Hudson, el norte de New Jersey y el área metropolitana de la ciudad de Nueva York. Reserva en línea en minutos y obtén un precio instantáneo antes de confirmar: $45 cubren las primeras 5 millas y luego $3 por milla, puerta a puerta. Las paradas extra cuestan $15 cada una, un ayudante (un segundo par de manos) cuesta +$35 cuando el trabajo lo necesita, y las entregas a la ciudad de Nueva York incluyen un recargo de $25 por peaje. Abrimos de 7 AM a 7 PM todos los días; las recogidas fuera de ese horario tienen un cargo de $15 fuera de horario para clientes nuevos.",
         "about.p2": "Weehawken, Union City, West New York, Hoboken, Jersey City, Secaucus, North Bergen, Guttenberg y las comunidades cercanas del condado de Hudson y el norte de New Jersey, además del área metropolitana de NYC — y más ciudades abrirán pronto en todo el país.",
         "footer.p": "GetQuickHaul es un servicio operado por GetQuickHaul LLC.",
         "dock.aria": "Contacto rápido",
@@ -3265,8 +3277,10 @@
         "svc.2t": "Cargas locais pequenas",
         "svc.3p": "Informe os endereços para calcular as milhas do trajeto e ver os valores base, de milhas e de paradas extras antes de reservar.",
         "svc.3t": "Preços instantâneos e detalhados",
+        "svc.4p": "Vai se mudar de casa ou apartamento? Nossos caminhões baú de 24–26 pés vêm com o caminhão e dois ajudantes incluídos. As mudanças custam $120 por hora com mínimo de 3 horas, mais $4 por milha da coleta até a entrega. Ligue para (551) 233-8583 para reservar sua mudança.",
+        "svc.4t": "Mudanças completas",
         "svc.h2": "Ajuda na medida certa para entregas locais.",
-        "svc.intro": "A GetQuickHaul se concentra em serviços que cabem em uma van de carga — sem os custos nem a complexidade de uma equipe completa de mudança.",
+        "svc.intro": "A GetQuickHaul cuida de tudo, de pacotes que cabem em uma van de carga a mudanças completas de casas e apartamentos com um caminhão baú e dois ajudantes — a ajuda certa para cada serviço.",
         "area.h2": "Coletas na sua área. Entregas para qualquer lugar.",
         "area.p": "Informe sua coleta e sua entrega e veja seu preço antes de reservar. Coletamos em todas as cidades onde um motorista da GetQuickHaul está na rua — e de lá, podemos entregar em qualquer lugar, com preço por milhas rodadas. Se a sua área de coleta ainda não estiver aberta, a reserva avisará na hora — e novas cidades são abertas conforme os motoristas se cadastram e são aprovados.",
         "area.metroLine": "Além disso, coletas em toda a região metropolitana de NYC e no norte de New Jersey — e mais cidades abrirão em breve em todo o país",
@@ -3666,8 +3680,8 @@
         "drv.wstep2": "<strong>O seu veículo</strong> — o que você dirige.",
         "drv.wstep3": "<strong>Documentos</strong> — a sua carteira de motorista, o registro e o seguro, enviados por e-mail.",
         "drv.wstep4": "<strong>Revisão</strong> — uma última olhada e depois enviar.",
-        "faq.a1": "A GetQuickHaul cuida de pacotes, caixas e cargas pequenas que cabem com segurança em uma van de carga.",
-        "faq.a2": "Não. O serviço é voltado para trabalhos menores de coleta e entrega, e não para mudanças grandes.",
+        "faq.a1": "A GetQuickHaul cuida de pacotes, caixas e cargas pequenas que cabem com segurança em uma van de carga — e mudanças completas de casas e apartamentos com nossos caminhões baú de 24–26 pés.",
+        "faq.a2": "Sim. Agora fazemos mudanças completas com caminhões baú de 24–26 pés, com o caminhão e dois ajudantes incluídos. As mudanças custam $120 por hora com mínimo de 3 horas, mais $4 por milha da coleta até a entrega. Ligue ou mande mensagem para (551) 233-8583 para reservar sua mudança.",
         "faq.a3": "O orçamento porta a porta é de $45 pelas primeiras 5 milhas e depois $3 por cada milha adicional. As paradas extras custam $15 cada uma. Um ajudante (um segundo par de mãos) custa +$35 quando o trabalho precisa dele, cotado antecipadamente. Aplica-se uma taxa adicional de pedágio de NYC de $25 quando a rota cruza o Hudson de ou para Manhattan. Coletas antes das 7 AM ou depois das 7 PM têm uma taxa adicional de $15 fora de horário.",
         "faq.a4": "Você pode pagar de três maneiras: com cartão de crédito ou débito — enviamos um link de pagamento seguro com o valor exato da sua viagem antes da viagem; com o Cash App ($GetQuickHaul); ou COD (dinheiro ou cheque), cobrado antes da descarga. Nada é devido ao reservar — o pagamento acontece depois que a sua reserva é confirmada.",
         "faq.a5": "A GetQuickHaul não transportará eletrodomésticos; mercadorias ilegais ou roubadas; substâncias controladas; armas de fogo ou munição; materiais perigosos, inflamáveis ou explosivos; nem qualquer coisa que não seja segura de transportar. Podemos inspecionar ou recusar uma carga.",
@@ -3693,8 +3707,9 @@
         "about.li3": "Coletas em lojas, armazéns e marketplaces",
         "about.li4": "Entregas comerciais em uma programação repetida",
         "about.li5": "Oportunidades para motoristas — proprietários-operadores ganham 80% de cada tarifa",
+        "about.li6": "Mudanças completas de casas e apartamentos — caminhão baú e dois ajudantes incluídos",
         "about.note": "Observação: não transportamos eletrodomésticos.",
-        "about.p1": "A GetQuickHaul oferece coleta e entrega rápida e cuidadosa de pacotes, cargas pequenas, móveis e coletas em lojas ou armazéns em Weehawken, no condado de Hudson, no norte de New Jersey e na área metropolitana da cidade de Nova York. Reserve on-line em minutos e receba um preço instantâneo antes de confirmar: $45 cobrem as primeiras 5 milhas e depois $3 por milha, porta a porta. As paradas extras custam $15 cada uma, um ajudante (um segundo par de mãos) custa +$35 quando o trabalho precisa dele, e as entregas para a cidade de Nova York incluem uma taxa adicional de pedágio de $25. Estamos abertos das 7 AM às 7 PM todos os dias; coletas fora desse horário têm uma taxa adicional de $15 fora de horário para novos clientes.",
+        "about.p1": "A GetQuickHaul oferece coleta e entrega rápida e cuidadosa de pacotes, cargas pequenas, móveis, mudanças completas e coletas em lojas ou armazéns em Weehawken, no condado de Hudson, no norte de New Jersey e na área metropolitana da cidade de Nova York. Reserve on-line em minutos e receba um preço instantâneo antes de confirmar: $45 cobrem as primeiras 5 milhas e depois $3 por milha, porta a porta. As paradas extras custam $15 cada uma, um ajudante (um segundo par de mãos) custa +$35 quando o trabalho precisa dele, e as entregas para a cidade de Nova York incluem uma taxa adicional de pedágio de $25. Estamos abertos das 7 AM às 7 PM todos os dias; coletas fora desse horário têm uma taxa adicional de $15 fora de horário para novos clientes.",
         "about.p2": "Weehawken, Union City, West New York, Hoboken, Jersey City, Secaucus, North Bergen, Guttenberg e as comunidades vizinhas do condado de Hudson e do norte de New Jersey, além da região metropolitana de NYC — e mais cidades abrirão em breve em todo o país.",
         "footer.p": "A GetQuickHaul é um serviço operado pela GetQuickHaul LLC.",
         "dock.aria": "Contato rápido",
