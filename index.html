@@ -973,7 +973,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         <div class="quote-intro">
           <p class="eyebrow" data-i18n="quote.instant">Instant quote</p>
           <h2 id="quote-title" data-i18n="quote.h2">Price your delivery.</h2>
-          <p data-i18n="quote.p">Price a one-time delivery or set a repeat schedule, then text the complete details to GetQuickHaul to book.</p>
+          <p data-i18n="quote.p">Price a one-time delivery or set a repeat schedule, then email the complete details to GetQuickHaul to book.</p>
         </div>
 
                 <div class="cac-entry" id="cac-entry">
@@ -1271,7 +1271,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
                   <p class="distance-status" id="distance-status" role="status" aria-live="polite" data-i18n="js.distInitial">Enter the full route and the driving miles will calculate here.</p>
                   <button class="distance-retry" id="distance-retry" type="button" hidden data-i18n="common.tryAgain">Try again</button>
                 </div>
-                <a class="btn btn-secondary out-of-area-text" id="out-of-area-text" href="sms:+15512338583" hidden data-i18n="js.outOfAreaBtn">Text us this route anyway</a>
+                <a class="btn btn-secondary out-of-area-text" id="out-of-area-text" href="mailto:getquickhaul@gmail.com" hidden data-i18n="js.outOfAreaBtn">Email us this route anyway</a>
                 <strong class="distance-estimate" id="distance-estimate"></strong>
                 <small class="distance-credit" id="distance-credit" data-i18n-html="book.distCredit">Address matching uses OpenStreetMap and Esri; route data comes from <a href="http://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> and OSRM. If an address can’t be found, you can enter miles manually.</small>
               </div>
@@ -1469,13 +1469,13 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
                 <li><span id="after-hours-label">After-hours surge (pickup outside 7 AM–7 PM)</span><strong id="after-hours-price">$0.00</strong></li>
               </ul>
               <div class="review-actions">
-                <button class="btn btn-primary text-book" id="text-book" type="button" data-i18n="review.submit">Submit booking to GetQuickHaul</button>
+                <button class="btn btn-primary text-book" id="text-book" type="button" data-i18n="review.submit">Submit booking</button>
                 <button class="btn btn-secondary" id="edit-quote" type="button" data-i18n="review.edit">Edit details</button>
-                <p class="form-status" id="form-status" data-i18n="review.statusInitial">Review the trip, then submit. The next screen confirms your booking went through and shows your booking reference.</p>
+                <p class="form-status" id="form-status" data-i18n="review.statusInitial">Review the trip, then submit. The next screen gives you an email button with everything filled in — pressing Send on that email books your trip and shows your booking reference.</p>
               </div>
               <div class="payment-note">
                 <h3 data-i18n="review.howToPay">How to pay</h3>
-                <p id="review-payment-note" data-i18n-html="review.payNote">After GetQuickHaul confirms the job, pay with Cash App at <strong>$GetQuickHaul</strong>. Selected photos must be attached in the text conversation.</p>
+                <p id="review-payment-note" data-i18n-html="review.payNote">After GetQuickHaul confirms the job, pay with Cash App at <strong>$GetQuickHaul</strong>. Selected photos must be attached to your booking email.</p>
               </div>
             </div>
           </aside>
@@ -1483,8 +1483,8 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
           <aside class="quote-form booking-confirmation" id="booking-confirmation" aria-live="polite" aria-labelledby="confirmation-title" hidden>
             <div class="confirmation-head">
               <div class="confirmation-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <p data-i18n="conf.kicker">Booking received</p>
-              <h3 id="confirmation-title" data-i18n="conf.h3">Your booking went through.</h3>
+              <p data-i18n="conf.kicker">One more step</p>
+              <h3 id="confirmation-title" data-i18n="conf.h3">Send your booking by email.</h3>
               <strong class="confirmation-reference" id="confirmation-reference"></strong>
             </div>
             <div class="confirmation-body">
@@ -1493,7 +1493,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
                 <span id="dispatch-status-text">One moment — your booking is being sent now. This line will change to “Sent” when it goes through, so please keep this page open for a few seconds.</span>
                 <button class="dispatch-retry" id="dispatch-retry" type="button" hidden data-i18n="conf.dispatchRetry">Try sending again</button>
               </div>
-              <p class="confirmation-intro" data-i18n="conf.intro">You’re done — your booking was sent automatically and you don’t need to send anything else. This page is your receipt: keep your booking reference above, and screenshot or bookmark this page to keep your trip summary.</p>
+              <p class="confirmation-intro" data-i18n="conf.intro">Tap “Email your booking to GetQuickHaul” below — it opens your email with everything filled in; just press Send. That email books your trip. Keep your booking reference above, and screenshot or bookmark this page to keep your trip summary.</p>
               <div class="confirmation-next">
                 <h4 data-i18n="conf.nextH">What happens next</h4>
                 <ol>
@@ -1514,14 +1514,14 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
                 <div><dt data-i18n="conf.dtSource">Order source</dt><dd id="confirmation-source">Website booking</dd></div>
                 <div class="confirmation-wide" id="confirmation-notes-row" hidden><dt data-i18n="conf.dtNotes">Notes</dt><dd id="confirmation-notes"></dd></div>
               </dl>
-              <p class="confirmation-backup-label" data-i18n-html="conf.backupLabel">Already sent — these are just extra copies<span>Optional: send the same booking again by text or email, for example to attach photos of your items. You don’t need to do this for your booking to count.</span></p>
+              <p class="confirmation-backup-label" data-i18n-html="conf.backupLabel">Send your booking to GetQuickHaul<span>Pressing Send on the email books your trip. You can attach photos of your items to the email. Texting the same details works too, if you prefer.</span></p>
               <div class="confirmation-actions">
-                <button class="btn btn-primary" id="confirmation-home" type="button" data-i18n="conf.goHome">Back to home</button>
-                <a class="btn btn-secondary" id="confirmation-text" href="#instant-quote" data-i18n="conf.textBtn">Text us an extra copy</a>
-                <a class="btn btn-secondary" id="confirmation-email" href="mailto:getquickhaul@gmail.com" data-i18n="conf.emailBtn">Email us an extra copy</a>
+                <a class="btn btn-primary" id="confirmation-email" href="mailto:getquickhaul@gmail.com" data-i18n="conf.emailBtn">Email your booking to GetQuickHaul</a>
+                <a class="btn btn-secondary" id="confirmation-text" href="#instant-quote" data-i18n="conf.textBtn">Text us the booking instead</a>
+                <button class="btn btn-secondary" id="confirmation-home" type="button" data-i18n="conf.goHome">Back to home</button>
                 <button class="btn btn-secondary" id="new-quote" type="button" data-i18n="conf.newQuote">Start a new quote</button>
               </div>
-              <p class="share-note" id="confirmation-sms-note" hidden data-i18n="conf.smsNote">Texting needs a phone with a messaging app. On a computer, use “Email us an extra copy” above — it sends the same trip details. Your booking above already went through either way.</p>
+              <p class="share-note" id="confirmation-sms-note" hidden data-i18n="conf.smsNote">Texting needs a phone with a messaging app. On a computer, use “Email your booking to GetQuickHaul” above — it sends the same trip details.</p>
               <p class="share-note" data-i18n="conf.shareNote">To share this receipt with someone else, use the app or browser’s Share control. The trip summary is carried in the booking link.</p>
             </div>
           </aside>
@@ -1629,7 +1629,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
                 <div class="distance-meta">
                   <p class="distance-status" id="phone-distance-status" role="status" aria-live="polite" data-i18n="js.phoneDistInitial">Enter the route, then tap Calculate price. The same service-area limits as the website apply.</p>
                 </div>
-                <a class="btn btn-secondary out-of-area-text" id="phone-out-of-area-text" href="sms:+15512338583" hidden data-i18n="js.outOfAreaBtn">Text us this route anyway</a>
+                <a class="btn btn-secondary out-of-area-text" id="phone-out-of-area-text" href="mailto:getquickhaul@gmail.com" hidden data-i18n="js.outOfAreaBtn">Email us this route anyway</a>
                 <p class="rate-note" data-i18n-html="phone.rateNote">Same door-to-door pricing as the website: <strong>$45 for the first 5 miles, then $3 per additional mile.</strong> A $25 NYC toll surcharge applies on Hudson crossings to or from Manhattan, and $15 for pickups before 7 AM or after 7 PM.</p>
               </div>
               <div class="phone-price-bar">
@@ -2208,7 +2208,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "w.dropoff": "Drop-off",
         "quote.h2": "Price your delivery.",
         "quote.instant": "Instant quote",
-        "quote.p": "Price a one-time delivery or set a repeat schedule, then text the complete details to GetQuickHaul to book.",
+        "quote.p": "Price a one-time delivery or set a repeat schedule, then email the complete details to GetQuickHaul to book.",
         "book.addStop": "+ Add an extra stop · $15",
         "book.distCredit": "Address matching uses OpenStreetMap and Esri; route data comes from <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap</a> and OSRM. If an address can’t be found, you can enter miles manually.",
         "book.kicker1": "Step 1 of 6",
@@ -2323,11 +2323,11 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "review.h3": "Your delivery price",
         "review.howToPay": "How to pay",
         "review.kicker": "Instant estimate",
-        "review.payNote": "After GetQuickHaul confirms the job, pay with Cash App at <strong>$GetQuickHaul</strong>. Selected photos must be attached in the text conversation.",
+        "review.payNote": "After GetQuickHaul confirms the job, pay with Cash App at <strong>$GetQuickHaul</strong>. Selected photos must be attached to your booking email.",
         "review.rateLabel": "Additional-mile rate",
-        "review.statusInitial": "Review the trip, then submit. The next screen confirms your booking went through and shows your booking reference.",
-        "review.submit": "Submit booking to GetQuickHaul",
-        "conf.backupLabel": "Already sent — these are just extra copies<span>Optional: send the same booking again by text or email, for example to attach photos of your items. You don’t need to do this for your booking to count.</span>",
+        "review.statusInitial": "Review the trip, then submit. The next screen gives you an email button with everything filled in — pressing Send on that email books your trip and shows your booking reference.",
+        "review.submit": "Submit booking",
+        "conf.backupLabel": "Send your booking to GetQuickHaul<span>Pressing Send on the email books your trip. You can attach photos of your items to the email. Texting the same details works too, if you prefer.</span>",
         "conf.dispatchRetry": "Try sending again",
         "conf.dtAfterHours": "After-hours surge",
         "conf.dtNotes": "Notes",
@@ -2335,10 +2335,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.dtRoute": "Route",
         "conf.dtSchedule": "Pickup schedule",
         "conf.dtSource": "Order source",
-        "conf.emailBtn": "Email us an extra copy",
-        "conf.h3": "Your booking went through.",
-        "conf.intro": "You’re done — your booking was sent automatically and you don’t need to send anything else. This page is your receipt: keep your booking reference above, and screenshot or bookmark this page to keep your trip summary.",
-        "conf.kicker": "Booking received",
+        "conf.emailBtn": "Email your booking to GetQuickHaul",
+        "conf.h3": "Send your booking by email.",
+        "conf.intro": "Tap “Email your booking to GetQuickHaul” below — it opens your email with everything filled in; just press Send. That email books your trip. Keep your booking reference above, and screenshot or bookmark this page to keep your trip summary.",
+        "conf.kicker": "One more step",
         "conf.newQuote": "Start a new quote",
         "conf.goHome": "Back to home",
         "conf.next1": "GetQuickHaul reviews your trip details.",
@@ -2346,8 +2346,8 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.next3": "If you don’t hear back shortly, call <a href=\"tel:+15512338583\">(551) 233-8583</a> and give your booking reference.",
         "conf.nextH": "What happens next",
         "conf.shareNote": "To share this receipt with someone else, use the app or browser’s Share control. The trip summary is carried in the booking link.",
-        "conf.smsNote": "Texting needs a phone with a messaging app. On a computer, use “Email us an extra copy” above — it sends the same trip details. Your booking above already went through either way.",
-        "conf.textBtn": "Text us an extra copy",
+        "conf.smsNote": "Texting needs a phone with a messaging app. On a computer, use “Email your booking to GetQuickHaul” above — it sends the same trip details.",
+        "conf.textBtn": "Text us the booking instead",
         "guide.h3": "Price by distance",
         "guide.m6": "6 miles",
         "guide.m10": "10 miles",
@@ -2642,14 +2642,14 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.bdTollNot": "NYC toll surcharge · not applied",
         "js.confDropoff": "Drop-off",
         "js.confPickup": "Pickup",
-        "js.dispCopyText": "This page is the receipt for a booking that was already submitted. GetQuickHaul will call or text the number on the booking to confirm the pickup. If you need to reach us, call (551) 233-8583 and give this reference.",
+        "js.dispCopyText": "This page is a copy of a booking summary. If it hasn’t been emailed to GetQuickHaul yet, tap “Email your booking to GetQuickHaul” below and press Send. If you need to reach us, call (551) 233-8583 and give this reference.",
         "js.dispCopyTitle": "Your booking copy — reference {ref}",
-        "js.dispFailText": "Your trip details and reference {ref} are saved on this page, but the automatic send didn’t answer. Please tap “Try sending again”, or send it yourself with “Text us an extra copy” or “Email us an extra copy” below — or call (551) 233-8583 and give your reference. Please don’t start a new booking; one is enough.",
-        "js.dispFailTitle": "We couldn’t confirm the automatic send",
-        "js.dispSendingText": "One moment — your booking is being sent now. This line will change to “Sent” when it goes through, so please keep this page open for a few seconds.",
-        "js.dispSendingTitle": "Sending your booking to GetQuickHaul…",
-        "js.dispSentText": "Your booking went through{when} under reference {ref}. You don’t need to do anything else — we’ll call or text you to confirm your pickup.",
-        "js.dispSentTitle": "✓ Sent — GetQuickHaul has your booking",
+        "js.dispFailText": "Your trip details and reference {ref} are saved on this page, but the automatic alert didn’t answer. Please tap “Email your booking to GetQuickHaul” below and press Send — or call (551) 233-8583 and give your reference. Please don’t start a new booking; one is enough.",
+        "js.dispFailTitle": "We couldn’t confirm the automatic alert",
+        "js.dispSendingText": "One moment — we’re sending an alert copy to GetQuickHaul now. The email button below is how you book: tap it and press Send.",
+        "js.dispSendingTitle": "Sending an alert copy to GetQuickHaul…",
+        "js.dispSentText": "GetQuickHaul got an alert copy{when} under reference {ref}. To finish booking, tap “Email your booking to GetQuickHaul” below and press Send — then we’ll call you to confirm your pickup.",
+        "js.dispSentTitle": "✓ Alert sent — now email your booking to finish",
         "js.dispWhenAt": " at {time}",
         "js.distFinding": "Finding each address and calculating the driving route…",
         "js.distInitial": "Enter the full route and the driving miles will calculate here.",
@@ -2671,10 +2671,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.driverStatusDefault": "Nothing is sent until you tap “Submit application” on the last step.",
         "js.estPrice": "Estimated delivery price: {price}",
         "js.extraStopN": "Extra stop {n}",
-        "js.formStatusReady": "Ready — tap “Submit booking to GetQuickHaul” and the next screen will confirm it went through, with your booking reference.",
+        "js.formStatusReady": "Ready — tap “Submit booking” and the next screen will give you an email button with your booking filled in, plus your booking reference.",
         "js.mileSuffix": " miles",
         "js.mileSuffixOne": " mile",
-        "js.outOfAreaBtn": "Text us this route anyway",
+        "js.outOfAreaBtn": "Email us this route anyway",
         "js.payInstrCard": "You chose card / debit card — after GetQuickHaul confirms your booking, we will send you a secure Stripe payment link for your exact trip total so you can pay before your trip.",
         "js.payInstrCash": "You chose cash — have the total ready and pay GetQuickHaul at pickup.",
         "js.payInstrCashApp": "After GetQuickHaul confirms the job, pay with Cash App at $GetQuickHaul.",
@@ -2695,7 +2695,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.photoAlt": "Selected item photo preview",
         "js.photoHintDefault": "Select up to 4 photos. You will attach them to the text message after your quote opens.",
         "js.photoHintMany": "The first 4 photos are shown. Attach the photos you want included after the text opens.",
-        "js.photosAttach": "Selected photos must be attached in the text conversation.",
+        "js.photosAttach": "Selected photos must be attached to your booking email.",
         "js.ratePerMile": "{rate}/mile",
         "js.reviewPlate": "· plate ",
         "js.routeCalc": "Calculate miles",
@@ -2762,7 +2762,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "w.dropoff": "Entrega",
         "quote.h2": "Calcula el precio de tu entrega.",
         "quote.instant": "Cotización instantánea",
-        "quote.p": "Calcula el precio de una entrega única o programa entregas repetidas, y luego envía los detalles completos por mensaje de texto a GetQuickHaul para reservar.",
+        "quote.p": "Calcula el precio de una entrega única o programa entregas repetidas, y luego envía los detalles completos por correo electrónico a GetQuickHaul para reservar.",
         "book.addStop": "+ Agregar una parada extra · $15",
         "book.distCredit": "La coincidencia de direcciones usa OpenStreetMap y Esri; los datos de ruta provienen de <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap</a> y OSRM. Si no se encuentra una dirección, puedes ingresar las millas manualmente.",
         "book.kicker1": "Paso 1 de 6",
@@ -2877,11 +2877,11 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "review.h3": "El precio de tu entrega",
         "review.howToPay": "Cómo pagar",
         "review.kicker": "Estimado instantáneo",
-        "review.payNote": "Cuando GetQuickHaul confirme el trabajo, paga con Cash App a <strong>$GetQuickHaul</strong>. Las fotos seleccionadas deben adjuntarse en la conversación por mensaje de texto.",
+        "review.payNote": "Cuando GetQuickHaul confirme el trabajo, paga con Cash App a <strong>$GetQuickHaul</strong>. Las fotos seleccionadas deben adjuntarse a tu correo de reserva.",
         "review.rateLabel": "Tarifa por milla adicional",
-        "review.statusInitial": "Revisa el viaje y luego envíalo. La siguiente pantalla confirma que tu reserva se envió y muestra tu referencia de reserva.",
-        "review.submit": "Enviar la reserva a GetQuickHaul",
-        "conf.backupLabel": "Ya se envió: estas son solo copias extra<span>Opcional: envía la misma reserva otra vez por mensaje de texto o correo, por ejemplo para adjuntar fotos de tus artículos. No necesitas hacerlo para que tu reserva cuente.</span>",
+        "review.statusInitial": "Revisa el viaje y luego envíalo. La siguiente pantalla te da un botón de correo con todo completado: al presionar Enviar en ese correo, tu viaje queda reservado y verás tu referencia de reserva.",
+        "review.submit": "Enviar la reserva",
+        "conf.backupLabel": "Envía tu reserva a GetQuickHaul<span>Al presionar Enviar en el correo, tu viaje queda reservado. Puedes adjuntar fotos de tus artículos al correo. Si prefieres, también puedes enviar los mismos detalles por mensaje de texto.</span>",
         "conf.dispatchRetry": "Intentar enviar de nuevo",
         "conf.dtAfterHours": "Recargo fuera de horario",
         "conf.dtNotes": "Notas",
@@ -2889,10 +2889,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.dtRoute": "Ruta",
         "conf.dtSchedule": "Horario de recogida",
         "conf.dtSource": "Origen del pedido",
-        "conf.emailBtn": "Envíanos una copia extra por correo",
-        "conf.h3": "Tu reserva se envió correctamente.",
-        "conf.intro": "Ya terminaste: tu reserva se envió automáticamente y no necesitas enviar nada más. Esta página es tu recibo: guarda tu referencia de reserva de arriba y haz una captura de pantalla o guarda esta página en favoritos para conservar el resumen de tu viaje.",
-        "conf.kicker": "Reserva recibida",
+        "conf.emailBtn": "Envía tu reserva por correo a GetQuickHaul",
+        "conf.h3": "Envía tu reserva por correo.",
+        "conf.intro": "Toca «Envía tu reserva por correo a GetQuickHaul» abajo: se abre tu correo con todo completado; solo presiona Enviar. Ese correo reserva tu viaje. Guarda tu referencia de reserva de arriba y haz una captura de pantalla o guarda esta página en favoritos para conservar el resumen de tu viaje.",
+        "conf.kicker": "Un paso más",
         "conf.newQuote": "Iniciar una nueva cotización",
         "conf.goHome": "Volver al inicio",
         "conf.next1": "GetQuickHaul revisa los detalles de tu viaje.",
@@ -2900,8 +2900,8 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.next3": "Si no recibes respuesta pronto, llama al <a href=\"tel:+15512338583\">(551) 233-8583</a> e indica tu referencia de reserva.",
         "conf.nextH": "Qué sigue",
         "conf.shareNote": "Para compartir este recibo con otra persona, usa el control Compartir de la aplicación o del navegador. El resumen del viaje va incluido en el enlace de la reserva.",
-        "conf.smsNote": "Para enviar mensajes de texto necesitas un teléfono con una aplicación de mensajería. En una computadora, usa «Envíanos una copia extra por correo» arriba: envía los mismos detalles del viaje. Tu reserva de arriba ya se envió de cualquier manera.",
-        "conf.textBtn": "Envíanos una copia extra por texto",
+        "conf.smsNote": "Para enviar mensajes de texto necesitas un teléfono con una aplicación de mensajería. En una computadora, usa «Envía tu reserva por correo a GetQuickHaul» arriba: envía los mismos detalles del viaje.",
+        "conf.textBtn": "Envíanos la reserva por texto",
         "guide.h3": "Precio según la distancia",
         "guide.m6": "6 millas",
         "guide.m10": "10 millas",
@@ -3196,14 +3196,14 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.bdTollNot": "Recargo por peaje de NYC · no aplicado",
         "js.confDropoff": "Entrega",
         "js.confPickup": "Recogida",
-        "js.dispCopyText": "Esta página es el recibo de una reserva que ya fue enviada. GetQuickHaul llamará o enviará un mensaje al número de la reserva para confirmar la recogida. Si necesitas contactarnos, llama al (551) 233-8583 e indica esta referencia.",
+        "js.dispCopyText": "Esta página es una copia del resumen de una reserva. Si aún no se envió por correo a GetQuickHaul, toca «Envía tu reserva por correo a GetQuickHaul» abajo y presiona Enviar. Si necesitas contactarnos, llama al (551) 233-8583 e indica esta referencia.",
         "js.dispCopyTitle": "Tu copia de la reserva — referencia {ref}",
-        "js.dispFailText": "Los detalles de tu viaje y la referencia {ref} están guardados en esta página, pero el envío automático no respondió. Toca «Intentar enviar de nuevo» o envíalo tú mismo con «Envíanos una copia extra por texto» o «Envíanos una copia extra por correo» abajo, o llama al (551) 233-8583 e indica tu referencia. No inicies una nueva reserva; con una es suficiente.",
-        "js.dispFailTitle": "No pudimos confirmar el envío automático",
-        "js.dispSendingText": "Un momento: tu reserva se está enviando ahora. Esta línea cambiará a «Enviado» cuando se complete, así que mantén esta página abierta unos segundos.",
-        "js.dispSendingTitle": "Enviando tu reserva a GetQuickHaul…",
-        "js.dispSentText": "Tu reserva se envió{when} con la referencia {ref}. No necesitas hacer nada más: te llamaremos o te enviaremos un mensaje para confirmar tu recogida.",
-        "js.dispSentTitle": "✓ Enviado: GetQuickHaul tiene tu reserva",
+        "js.dispFailText": "Los detalles de tu viaje y la referencia {ref} están guardados en esta página, pero el aviso automático no respondió. Toca «Envía tu reserva por correo a GetQuickHaul» abajo y presiona Enviar, o llama al (551) 233-8583 e indica tu referencia. No inicies una nueva reserva; con una es suficiente.",
+        "js.dispFailTitle": "No pudimos confirmar el aviso automático",
+        "js.dispSendingText": "Un momento: estamos enviando una copia de aviso a GetQuickHaul. El botón de correo de abajo es cómo reservas: tócalo y presiona Enviar.",
+        "js.dispSendingTitle": "Enviando una copia de aviso a GetQuickHaul…",
+        "js.dispSentText": "GetQuickHaul recibió una copia de aviso{when} con la referencia {ref}. Para completar tu reserva, toca «Envía tu reserva por correo a GetQuickHaul» abajo y presiona Enviar; luego te llamaremos para confirmar tu recogida.",
+        "js.dispSentTitle": "✓ Aviso enviado: ahora envía tu reserva por correo para terminar",
         "js.dispWhenAt": " a las {time}",
         "js.distFinding": "Buscando cada dirección y calculando la ruta de manejo…",
         "js.distInitial": "Ingresa la ruta completa y las millas del recorrido se calcularán aquí.",
@@ -3225,10 +3225,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.driverStatusDefault": "No se envía nada hasta que toques «Enviar la solicitud» en el último paso.",
         "js.estPrice": "Precio estimado de la entrega: {price}",
         "js.extraStopN": "Parada extra {n}",
-        "js.formStatusReady": "Listo: toca «Enviar la reserva a GetQuickHaul» y la siguiente pantalla confirmará que se envió, con tu referencia de reserva.",
+        "js.formStatusReady": "Listo: toca «Enviar la reserva» y la siguiente pantalla te dará un botón de correo con tu reserva completada, además de tu referencia de reserva.",
         "js.mileSuffix": " millas",
         "js.mileSuffixOne": " milla",
-        "js.outOfAreaBtn": "Envíanos esta ruta por texto de todos modos",
+        "js.outOfAreaBtn": "Envíanos esta ruta por correo de todos modos",
         "js.payInstrCard": "Elegiste tarjeta de crédito / débito: cuando GetQuickHaul confirme tu reserva, te enviaremos un enlace de pago seguro de Stripe por el total exacto de tu viaje para que pagues antes de tu viaje.",
         "js.payInstrCash": "Elegiste efectivo: ten el total listo y paga a GetQuickHaul en la recogida.",
         "js.payInstrCashApp": "Cuando GetQuickHaul confirme el trabajo, paga con Cash App a $GetQuickHaul.",
@@ -3249,7 +3249,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.photoAlt": "Vista previa de la foto del artículo seleccionado",
         "js.photoHintDefault": "Selecciona hasta 4 fotos. Las adjuntarás al mensaje de texto cuando se abra tu cotización.",
         "js.photoHintMany": "Se muestran las primeras 4 fotos. Adjunta las fotos que quieras incluir cuando se abra el mensaje.",
-        "js.photosAttach": "Las fotos seleccionadas deben adjuntarse en la conversación por mensaje de texto.",
+        "js.photosAttach": "Las fotos seleccionadas deben adjuntarse a tu correo de reserva.",
         "js.ratePerMile": "{rate}/milla",
         "js.reviewPlate": "· placa ",
         "js.routeCalc": "Calcular millas",
@@ -3316,7 +3316,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "w.dropoff": "Entrega",
         "quote.h2": "Calcule o preço da sua entrega.",
         "quote.instant": "Orçamento instantâneo",
-        "quote.p": "Calcule o preço de uma entrega única ou programe entregas repetidas e depois envie os detalhes completos por mensagem de texto para a GetQuickHaul para reservar.",
+        "quote.p": "Calcule o preço de uma entrega única ou programe entregas repetidas e depois envie os detalhes completos por e-mail para a GetQuickHaul para reservar.",
         "book.addStop": "+ Adicionar uma parada extra · $15",
         "book.distCredit": "A correspondência de endereços usa OpenStreetMap e Esri; os dados de rota vêm de <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap</a> e OSRM. Se um endereço não for encontrado, você pode informar as milhas manualmente.",
         "book.kicker1": "Etapa 1 de 6",
@@ -3431,11 +3431,11 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "review.h3": "O preço da sua entrega",
         "review.howToPay": "Como pagar",
         "review.kicker": "Estimativa instantânea",
-        "review.payNote": "Depois que a GetQuickHaul confirmar o serviço, pague com o Cash App em <strong>$GetQuickHaul</strong>. As fotos selecionadas devem ser anexadas na conversa por mensagem de texto.",
+        "review.payNote": "Depois que a GetQuickHaul confirmar o serviço, pague com o Cash App em <strong>$GetQuickHaul</strong>. As fotos selecionadas devem ser anexadas ao seu e-mail de reserva.",
         "review.rateLabel": "Tarifa por milha adicional",
-        "review.statusInitial": "Revise a viagem e depois envie. A próxima tela confirma que a sua reserva foi enviada e mostra a sua referência de reserva.",
-        "review.submit": "Enviar reserva para a GetQuickHaul",
-        "conf.backupLabel": "Já foi enviado — estas são apenas cópias extras<span>Opcional: envie a mesma reserva novamente por mensagem de texto ou e-mail, por exemplo para anexar fotos dos seus itens. Você não precisa fazer isso para que a sua reserva conte.</span>",
+        "review.statusInitial": "Revise a viagem e depois envie. A próxima tela mostra um botão de e-mail com tudo preenchido — ao pressionar Enviar nesse e-mail, a sua viagem fica reservada e você vê a sua referência de reserva.",
+        "review.submit": "Enviar reserva",
+        "conf.backupLabel": "Envie a sua reserva para a GetQuickHaul<span>Ao pressionar Enviar no e-mail, a sua viagem fica reservada. Você pode anexar fotos dos seus itens ao e-mail. Se preferir, também pode enviar os mesmos detalhes por mensagem de texto.</span>",
         "conf.dispatchRetry": "Tentar enviar de novo",
         "conf.dtAfterHours": "Taxa extra fora de horário",
         "conf.dtNotes": "Observações",
@@ -3443,10 +3443,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.dtRoute": "Rota",
         "conf.dtSchedule": "Horário de coleta",
         "conf.dtSource": "Origem do pedido",
-        "conf.emailBtn": "Envie-nos uma cópia extra por e-mail",
-        "conf.h3": "Sua reserva foi enviada.",
-        "conf.intro": "Pronto — a sua reserva foi enviada automaticamente e você não precisa enviar mais nada. Esta página é o seu recibo: guarde a sua referência de reserva acima e faça uma captura de tela ou salve esta página nos favoritos para manter o resumo da sua viagem.",
-        "conf.kicker": "Reserva recebida",
+        "conf.emailBtn": "Envie a sua reserva por e-mail para a GetQuickHaul",
+        "conf.h3": "Envie a sua reserva por e-mail.",
+        "conf.intro": "Toque em “Envie a sua reserva por e-mail para a GetQuickHaul” abaixo — o seu e-mail abre com tudo preenchido; basta pressionar Enviar. Esse e-mail reserva a sua viagem. Guarde a sua referência de reserva acima e faça uma captura de tela ou salve esta página nos favoritos para manter o resumo da sua viagem.",
+        "conf.kicker": "Mais um passo",
         "conf.newQuote": "Começar um novo orçamento",
         "conf.goHome": "Voltar ao início",
         "conf.next1": "A GetQuickHaul revisa os detalhes da sua viagem.",
@@ -3454,8 +3454,8 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "conf.next3": "Se não tiver resposta em breve, ligue para <a href=\"tel:+15512338583\">(551) 233-8583</a> e informe a sua referência de reserva.",
         "conf.nextH": "O que acontece a seguir",
         "conf.shareNote": "Para compartilhar este recibo com outra pessoa, use o botão Compartilhar do aplicativo ou do navegador. O resumo da viagem vai incluído no link da reserva.",
-        "conf.smsNote": "Para enviar mensagens de texto, é preciso um telefone com um aplicativo de mensagens. Em um computador, use “Envie-nos uma cópia extra por e-mail” acima — ele envia os mesmos detalhes da viagem. De qualquer forma, a sua reserva acima já foi enviada.",
-        "conf.textBtn": "Envie-nos uma cópia extra por mensagem de texto",
+        "conf.smsNote": "Para enviar mensagens de texto, é preciso um telefone com um aplicativo de mensagens. Em um computador, use “Envie a sua reserva por e-mail para a GetQuickHaul” acima — ele envia os mesmos detalhes da viagem.",
+        "conf.textBtn": "Envie-nos a reserva por mensagem de texto",
         "guide.h3": "Preço por distância",
         "guide.m6": "6 milhas",
         "guide.m10": "10 milhas",
@@ -3750,14 +3750,14 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.bdTollNot": "Taxa adicional de pedágio de NYC · não aplicada",
         "js.confDropoff": "Entrega",
         "js.confPickup": "Coleta",
-        "js.dispCopyText": "Esta página é o recibo de uma reserva que já foi enviada. A GetQuickHaul ligará ou enviará uma mensagem para o número da reserva para confirmar a coleta. Se você precisar falar com a gente, ligue para (551) 233-8583 e informe esta referência.",
+        "js.dispCopyText": "Esta página é uma cópia do resumo de uma reserva. Se ela ainda não foi enviada por e-mail para a GetQuickHaul, toque em “Envie a sua reserva por e-mail para a GetQuickHaul” abaixo e pressione Enviar. Se precisar falar com a gente, ligue para (551) 233-8583 e informe esta referência.",
         "js.dispCopyTitle": "A sua cópia da reserva — referência {ref}",
-        "js.dispFailText": "Os detalhes da sua viagem e a referência {ref} estão salvos nesta página, mas o envio automático não respondeu. Toque em “Tentar enviar de novo” ou envie você mesmo com “Envie-nos uma cópia extra por mensagem de texto” ou “Envie-nos uma cópia extra por e-mail” abaixo — ou ligue para (551) 233-8583 e informe a sua referência. Não comece uma nova reserva; uma é suficiente.",
-        "js.dispFailTitle": "Não foi possível confirmar o envio automático",
-        "js.dispSendingText": "Um momento — a sua reserva está sendo enviada agora. Esta linha mudará para “Enviado” quando ela passar, então mantenha esta página aberta por alguns segundos.",
-        "js.dispSendingTitle": "Enviando a sua reserva para a GetQuickHaul…",
-        "js.dispSentText": "A sua reserva foi enviada{when} com a referência {ref}. Você não precisa fazer mais nada — ligaremos ou enviaremos uma mensagem para confirmar a sua coleta.",
-        "js.dispSentTitle": "✓ Enviado — a GetQuickHaul já tem a sua reserva",
+        "js.dispFailText": "Os detalhes da sua viagem e a referência {ref} estão salvos nesta página, mas o aviso automático não respondeu. Toque em “Envie a sua reserva por e-mail para a GetQuickHaul” abaixo e pressione Enviar — ou ligue para (551) 233-8583 e informe a sua referência. Não comece uma nova reserva; uma é suficiente.",
+        "js.dispFailTitle": "Não foi possível confirmar o aviso automático",
+        "js.dispSendingText": "Um momento — estamos enviando uma cópia de aviso para a GetQuickHaul. O botão de e-mail abaixo é como você reserva: toque nele e pressione Enviar.",
+        "js.dispSendingTitle": "Enviando uma cópia de aviso para a GetQuickHaul…",
+        "js.dispSentText": "A GetQuickHaul recebeu uma cópia de aviso{when} com a referência {ref}. Para concluir a reserva, toque em “Envie a sua reserva por e-mail para a GetQuickHaul” abaixo e pressione Enviar — depois ligaremos para confirmar a sua coleta.",
+        "js.dispSentTitle": "✓ Aviso enviado — agora envie a sua reserva por e-mail para concluir",
         "js.dispWhenAt": " às {time}",
         "js.distFinding": "Procurando cada endereço e calculando a rota de carro…",
         "js.distInitial": "Informe a rota completa e as milhas do trajeto serão calculadas aqui.",
@@ -3779,10 +3779,10 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.driverStatusDefault": "Nada é enviado até você tocar em “Enviar candidatura” na última etapa.",
         "js.estPrice": "Preço estimado da entrega: {price}",
         "js.extraStopN": "Parada extra {n}",
-        "js.formStatusReady": "Pronto — toque em “Enviar reserva para a GetQuickHaul” e a próxima tela confirmará que ela foi enviada, com a sua referência de reserva.",
+        "js.formStatusReady": "Pronto — toque em “Enviar reserva” e a próxima tela mostrará um botão de e-mail com a sua reserva preenchida, além da sua referência de reserva.",
         "js.mileSuffix": " milhas",
         "js.mileSuffixOne": " milha",
-        "js.outOfAreaBtn": "Enviar esta rota por mensagem de texto mesmo assim",
+        "js.outOfAreaBtn": "Envie esta rota por e-mail mesmo assim",
         "js.payInstrCard": "Você escolheu cartão de crédito / débito — depois que a GetQuickHaul confirmar a sua reserva, enviaremos um link de pagamento seguro da Stripe com o valor exato da sua viagem para você pagar antes da viagem.",
         "js.payInstrCash": "Você escolheu dinheiro — tenha o valor total pronto e pague a GetQuickHaul na coleta.",
         "js.payInstrCashApp": "Depois que a GetQuickHaul confirmar o serviço, pague com o Cash App em $GetQuickHaul.",
@@ -3803,7 +3803,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         "js.photoAlt": "Pré-visualização da foto do item selecionado",
         "js.photoHintDefault": "Selecione até 4 fotos. Você as anexará à mensagem de texto depois que o seu orçamento for aberto.",
         "js.photoHintMany": "As 4 primeiras fotos são exibidas. Anexe as fotos que quiser incluir depois que a mensagem de texto for aberta.",
-        "js.photosAttach": "As fotos selecionadas devem ser anexadas na conversa por mensagem de texto.",
+        "js.photosAttach": "As fotos selecionadas devem ser anexadas ao seu e-mail de reserva.",
         "js.ratePerMile": "{rate}/milha",
         "js.reviewPlate": "· placa ",
         "js.routeCalc": "Calcular milhas",
@@ -4399,7 +4399,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         distanceInput.placeholder = t('js.distOutside');
         distanceEstimate.textContent = t('js.distOutEstimate');
         distanceRetry.hidden = true;
-        outOfAreaText.href = textMessageHref('+15512338583', [
+        outOfAreaText.href = 'mailto:getquickhaul@gmail.com?subject=' + encodeURIComponent('Out-of-area route - GetQuickHaul') + '&body=' + encodeURIComponent([
           'Hi GetQuickHaul, I tried to book this out-of-area route:',
           '',
           'Pickup: ' + fullAddress('pickup'),
@@ -5184,11 +5184,12 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
           confirmationNotesRow.hidden = true;
         }
         confirmationText.href = textMessageHref('+15512338583', bookingMessage(data, contact));
-        // Email send option: the same trip summary as the text message,
-        // pre-addressed to GetQuickHaul with the booking reference in the
-        // subject, so a customer on a computer with no phone can still
-        // send the booking from their own email.
-        confirmationEmail.href = 'mailto:getquickhaul@gmail.com?subject=' + encodeURIComponent('Booking ' + data.r) + '&body=' + encodeURIComponent(bookingMessage(data, contact));
+        // Primary send path (2026-12-31): the customer emails the booking
+        // to GetQuickHaul — the same trip summary the text option carries,
+        // pre-addressed under the standard booking subject. Business SMS
+        // is down pending Twilio A2P approval, so this email send is the
+        // booking; the text link above remains only as a secondary option.
+        confirmationEmail.href = 'mailto:getquickhaul@gmail.com?subject=' + encodeURIComponent('New booking - GetQuickHaul') + '&body=' + encodeURIComponent(bookingMessage(data, contact));
         form.hidden = true;
         review.hidden = true;
         bookingConfirmation.hidden = false;
@@ -5425,7 +5426,8 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
       // client-visible source. Automatic dispatch alerts are disabled
       // until dispatch is proxied through a server-side action holding a
       // rotated secret. Bookings still complete: the confirmation screen
-      // shows and the text/email backup copies still work.
+      // shows and its email booking send still works (the text link is
+      // kept only as a secondary copy).
       function dispatchBookingAlert(data, contact) {
         // Automatic booking alert: POST the confirmed booking to the
         // dispatch function. It runs only after the confirmation is
@@ -5553,7 +5555,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
       // booking reference, confirmation screen and dispatch alert — with
       // the order marked as a phone order (src: 'phone'). The same
       // service-area restrictions as the customer flow apply: an
-      // out-of-area route is blocked, with the same “Text us this route
+      // out-of-area route is blocked, with the same “Email us this route
       // anyway” lead-capture option the customer flow offers.
 
       function showPhoneOrder() {
@@ -5705,7 +5707,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
 
       // Mirrors the customer flow's out-of-area block: the order cannot be
       // created, the distance stays unpriced, and the only way forward is
-      // the lead-capture text with the route, exactly as on the website.
+      // the lead-capture email with the route, exactly as on the website.
       function phoneBlockOutOfArea() {
         phoneOutOfArea = true;
         phoneCalculatedSignature = '';
@@ -5713,7 +5715,7 @@ src="https://www.facebook.com/tr?id=1530664748950148&ev=PageView&noscript=1"
         phoneDistance.value = '';
         phoneDistance.placeholder = t('js.distOutside');
         updatePhonePrice();
-        phoneOutOfAreaText.href = textMessageHref('+15512338583', [
+        phoneOutOfAreaText.href = 'mailto:getquickhaul@gmail.com?subject=' + encodeURIComponent('Out-of-area route - GetQuickHaul') + '&body=' + encodeURIComponent([
           'Hi GetQuickHaul, I tried to book this out-of-area route:',
           '',
           'Pickup: ' + phoneFullAddress('phone-pickup'),
